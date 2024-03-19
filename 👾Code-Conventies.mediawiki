@@ -24,6 +24,7 @@ __NOTOC__
 == Korte code ==
 Houd de code zo kort mogelijk. Door bijvoorbeeld:
 * In plaats van <code>_coinsCollected += 1</code>, <code>_coinsCollected++</code> te gebruiken.
+** Wanneer er meer dan 1 moet worden toegevoegd, gebruik dan <code>_coincsCollected += 5</code> in plaats van <code>_coinsCollected = _coincsCollected + 5</code>.
 * Een [https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/conditional-operator ternary operator] in te gebruiken plaats van een if-else statement.
 
 [[https://github.com/KilianB95/Project_VooDoo_/assets/43441605/b58b7fd6-5fc8-4637-bea2-e93a9a5c1ec4.png]]
