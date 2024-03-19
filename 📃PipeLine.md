@@ -51,7 +51,7 @@ Art:
 1.
 2. de models worden geexport in de .fbx bestand
 
-###export regels:
+### export regels:
 1. na kijken of de origin van de model goed staat.
 2. na kijken of de coordinaten gereset zijn.
 3. na kijken of alles de goede benaming heeft.
