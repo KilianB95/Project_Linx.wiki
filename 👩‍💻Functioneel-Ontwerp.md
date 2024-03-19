@@ -64,8 +64,16 @@ Onze game heeft de volgende Systeemeisen:
    ### Ping
 
 ## Currency
-  ### Dukaten
-  Dit is een middel om je upgrades te kopen.
+   ### Dukaten
+   Dit is een middel om je upgrades te kopen.
+
+## Bots
+   ### Ai Vriendelijk
+   Deze Bots helpen de speler zodat deze als invulling voldoen om zo de game speelbaar te houden.
+   En om de speler te kunnen helpen.
+   
+   ### Ai Vijanden
+   Deze Bots zijn de vijanden van de spelers die in de village aanwezig zijn.
 
 
 
