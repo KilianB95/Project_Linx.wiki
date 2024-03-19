@@ -1,3 +1,4 @@
+__NOTOC__
 == Comments ==
 * Het is belangrijk om comments bij je code te hebben. Er hoeven geen comments naast variabelen, tenzij het echt nodig is. Let erop dat de comments kort maar krachtig zijn.
 ** Voor comments van 4 of meer regels, gebruik /* */ in plaats van meerdere //
@@ -20,10 +21,14 @@
 * If-statements met maar 1 lijn, zonder accolades ( {} ). If-statement met meerdere lijnen wél met accolades.
 ** (code snippet toevoegen)
 
-* Wanneer mogelijk, gebruik een [https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/conditional-operator ternary operator] in plaats van een if-else statement.
+== Korte code ==
+Houd de code zo kort mogelijk. Door bijvoorbeeld:
+* In plaats van <code>_coinsCollected += 1</code>, <code>_coinsCollected++</code> te gebruiken.
+* Een [https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/conditional-operator ternary operator] in te gebruiken plaats van een if-else statement.
 
 [[https://github.com/KilianB95/Project_VooDoo_/assets/43441605/b58b7fd6-5fc8-4637-bea2-e93a9a5c1ec4.png]]
 [[https://github.com/KilianB95/Project_VooDoo_/assets/43441605/603fcf49-6a25-4364-b2e2-aa3109d00954.png]]
+
 
 == Overig ==
 * De gebruikte Unity versie is versie 2022.3.10f1.
