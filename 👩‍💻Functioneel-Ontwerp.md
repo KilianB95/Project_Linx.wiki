@@ -79,13 +79,3 @@ Onze game heeft de volgende Systeemeisen:
 
 
 ## Besturing:
-
-
-
-
-## Onderdelen in de game:
-
-
-
-
- 
