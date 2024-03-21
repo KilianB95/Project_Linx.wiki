@@ -8,6 +8,13 @@ Lead Developer: Kilian
 
 Lead Artists: Anas, Lisa
 
+## Software in gebruik
+1. Visual Studio 2022
+2. Unity 2022.3.10f
+3. Github Desktop
+4. Blender
+
+
 ## Development werkproces
 
 ### Feature/art Research:
@@ -65,3 +72,5 @@ Art:
 ### Textures:
 
 ### 2D Art:
+
+### Animaties:
