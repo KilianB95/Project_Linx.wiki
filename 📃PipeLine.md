@@ -1,6 +1,6 @@
 ## Pipeline
 
-In de pipeline worden de workflow en asset workflow van de artist en developers vast gelegt, dit houd in hoe we te werk gaan met features of art en hoe dit word na gekeken door de lead artist en developer of iemand anders van het team.
+In de pipeline worden de developer workflow en asset workflow vastgelegd, dit houd in hoe we te werk gaan met features of art en hoe dit word nagekeken door de lead artist/developer of iemand anders van het team.
 
 ### Lead Developers en Artist
 
@@ -19,52 +19,51 @@ Lead Artists: Anas, Lisa
 
 ### Feature/art Research:
 Dev: 
-1. er word technisch onderzoek gedaan over hoe de feature werkt en hoe de feature gebruikt gaat worden in het project. 
-2. het technisch onderzoek word vast gelegt in technisch ontwerp bestand en word geleverd op github.
+1. Er word technisch onderzoek gedaan over hoe de feature werkt en hoe de feature gebruikt gaat worden in het project.
+2. Het technisch onderzoek word vastgelegd in het technisch ontwerp en word geleverd op de Github.
 
 Art:
-1. voor art word er research gedaan welk kleurenthema bij de game genre past.
-2. de resultaten van de research word dan in de style guide geïmplementeerd.
+1. Voor art word er research gedaan welk kleurenthema bij de gamegenre past.
+2. De resultaten van de research word dan in de style guide geïmplementeerd.
 
 ### Git branch en unity scene:
-1. via Github Desktop word er een nieuwe branch aangemaakt dat overerft van de Prototype branch.
-2. de benaming van de branch word als volgt voor development: "Feature_NaamVanFeature", voor art: "Art_NaamVanArt".
-3. in unity wordt een Scene gemaakt in de scene folder.
-4. de benaming van de scene wordt het zelfde als de branch waar je in werkt.
+1. Via Github Desktop wordt er een nieuwe branch aangemaakt dat overerft van de `Prototype` branch.
+2. De benaming van de branch is als volgt: voor development is het "Feature_NaamVanFeature`, voor art is het: `Art_NaamVanArt`.
+3. In Unity wordt een Scene gemaakt in de scene folder of een subfolder in de scene folder.
+4. De benaming van de scene wordt hetzelfde als de branch waar in gewerkt word.
 
 ### Git commit/push:
-1. als er een commit word gemaakt in github desktop leg je in de summary van de commit in steekwoorden uit wat je gedaan hebt.
-2. indien nodig, zet je een kleine beschrijving van wat je hebt gedaan.
-3. als de summary en description zijn in gevuld kan je het commiten en pushen naar origin.
-4. aan het einde van de dag commit en push je veranderingen, ook al zijn ze niet af.
+1. Als er een commit word gemaakt in Github Desktop leg je in de summary van de commit in steekwoorden uit wat je gedaan hebt.
+2. Indien nodig, zet je een kleine beschrijving van wat je hebt gedaan in de description van de commit.
+3. Als de summary en description zijn ingevuld kan je het committen en pushen naar origin.
+4. Aan het einde van de dag commit en push je alle veranderingen, ook al zijn ze niet af.
 
 ### pull request: 
 Dev:
-1. de code word nagekeken of er aan de code conventions is gehouden.
-2. dat de script de juiste benaming heeft.
-3. als een review word gedaan, worden comments gebruikt voor feedback en goedkeuring van de pull request.
+1. De code word nagekeken of er aan de code conventions is gehouden.
+2. Er word gekeken of de scripts de juiste benamingen hebben.
+3. Als een review word gedaan, worden comments gebruikt voor feedback en goedkeuring van de pull request.
 
 Art:
-1. voor art word er nagekeken of assets, animaties ect... goed geïmplementeerd worden in unity en of de benamingen van art, models, animaties en vfx kloppen en dat ze in de juiste folders staan.
-2. er word nagekeken of de model in de juiste bestandstype is geËxporteerd.
+1. Voor art word er nagekeken of assets, animaties ect... goed geïmplementeerd worden in unity en of de benamingen van art, models, animaties en vfx kloppen en dat ze in de juiste folders staan.
+2. Er word nagekeken of de model in de juiste bestandstype is geëxporteerd.
 
 ### Mergen:
-
-1. wanneer een feature af is en de pull request is goedgekeurd dan word het gelijk geïntegreerd in het prototype.
-2. als er tijdens het mergen of het implementeren er merge errors of bugs in zitten, ga dan met de lead dev zitten.
+1. Wanneer een feature af is en de pull request is goedgekeurd dan word het gelijk geïntegreerd in het prototype.
+2. Als er tijdens het mergen of het implementeren er merge errors of bugs in zitten, ga dan met de lead dev zitten.
 
 ## Assets
 
 ### Models:
 
 1.
-2. de models worden geËxport in de .fbx bestand
+2. De models worden geëxport in de .fbx bestand.
 
 ### export regels:
-1. nakijken of de origin van de model goed staat.
-2. nakijken of de pivot en coordinaten gereset zijn.
-3. nakijken of alles de goede benaming heeft.
-4. nakijken of de export settings in blender goed staan.
+1. Nakijken of de origin van de model goed staat.
+2. Nakijken of de pivot en coordinaten gereset zijn.
+3. Nakijken of alles de goede benaming heeft.
+4. Nakijken of de export settings in blender goed staan.
 
 ### Textures:
 
