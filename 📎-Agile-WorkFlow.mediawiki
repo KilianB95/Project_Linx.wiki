@@ -1,0 +1,14 @@
+[https://trello.com/b/7zDhvcrB/examen-2024 Trello board]
+
+== Workflow ==
+* Voordat een todo wordt gemaakt, moet er een UserStory voor zijn. Deze Userstory wordt gemaakt in de "Userstories" lijst, deze is als volgt geformuleerd: "[Nummer] Als speler wil ik [feature], zodat [reden]".
+
+* Elke todo '''moet''' aan een Userstory vast zitten. Om dit duidelijk te maken, begin de todo met het nummer van Userstory gevolgd door het nummer van de todo. Bijvoorbeeld: "1.1 Speler movement", "1.2 Movement met controller" en "2.1 Camera movement".
+
+* Geef elk kaartje de juiste labels. Elk kaartje (met uitzondering van Userstory-kaartjes) hebben minimaal 3 labels: een dev/art label, een priority (low/medium/high) label en een sprint label.
+** Userstory-kaartjes moeten het "UserStory" label en een sprint label hebben.
+
+* Als je aan een bepaalde todo werkt, klik dan op "deelnemen" op het kaartje. Verplaats deze todo dan van de "To Do" of "Sprint-Backlog" lijst naar de "In Progress" lijst.
+
+* Wanneer een todo af is, verplaats deze naar de "Ready For Integration" lijst. Wanneer de pull request goedgekeurd is en de feature is geïntegreerd, verplaats dan het kaartje naar "Done".
+** Wanneer alle todos van een bepaalde Userstory af zijn, verplaats de Userstory-kaart dan naar de "Userstories Done" lijst.
