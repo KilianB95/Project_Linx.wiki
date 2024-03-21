@@ -26,6 +26,11 @@ Art:
 3. in unity wordt een Scene gemaakt in de scene folder.
 4. de benaming van de scene wordt voor features "NaamVanFeature" en voor art "Art_NaamVanArt".
 
+### Git commit/push:
+1. als er een commit word gemaakt in github desktop leg je in de summary van de commit abstract uit wat je gedaan hebt.
+2. als de summary is in gevuld zet je in de description van de commit globaal en in steek worden wat je allemaal hebt toegevoegd of verwijderd hebt zodat het snel duidelijk is wat er is gedaan in de commit.
+3. als de summary en description zijn in gefuld kan je het commiten en pushen in github desktop.
+
 ### pull request: 
 Dev:
 1. voor code word er na gekeken of er aan de code conventions word gehouden.
@@ -39,7 +44,7 @@ Art:
 3. of de benamingen van art, models, animaties en vfx kloppen en dat ze in de juiste folders worden gedaan.
 4. er word nagekeken of de benamingen van de branch bij de art kloppen zodat het duidelijk is waarvoor deze models, 2D art, animaties etc gebruikt gaan worden.
 
-### Mergen
+### Mergen:
 
 1. wanneer een feature af is en de pull request is goedgekeurd dan word het gelijk geintergreerd in het prototype.
 2. als er bugs in zitten ga dan met de lead dev zitten.
