@@ -14,7 +14,6 @@ Lead Artists: Anas, Lisa
 3. Github Desktop
 4. Blender
 
-
 ## Development werkproces
 
 ### Feature/art Research:
