@@ -61,10 +61,10 @@ Art:
 2. de models worden geexport in de .fbx bestand
 
 ### export regels:
-1. na kijken of de origin van de model goed staat.
-2. na kijken of de coordinaten gereset zijn.
-3. na kijken of alles de goede benaming heeft.
-4. na kijken of de export settings in blender staan.
+1. nakijken of de origin van de model goed staat.
+2. nakijken of de pivot en coordinaten gereset zijn.
+3. nakijken of alles de goede benaming heeft.
+4. nakijken of de export settings in blender goed staan.
 
 ### Textures:
 
