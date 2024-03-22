@@ -30,3 +30,5 @@ Houd de code zo kort mogelijk. Door bijvoorbeeld:
 [[https://github.com/KilianB95/Project_VooDoo_/assets/43441605/b58b7fd6-5fc8-4637-bea2-e93a9a5c1ec4.png]]
 [[https://github.com/KilianB95/Project_VooDoo_/assets/43441605/603fcf49-6a25-4364-b2e2-aa3109d00954.png]]
 
+== Overige conventies ==
+* Gebruik de <code>Awake</code> functie voor <code>GetComponent()</code> of <code>GameObject.Find()</code> in plaats van de <code>Start</code> functie of de inspector.
