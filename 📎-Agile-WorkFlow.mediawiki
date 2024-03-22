@@ -13,3 +13,4 @@
 
 * Wanneer een todo af is, verplaats deze naar de "Ready For Integration" lijst. Wanneer de pull request goedgekeurd is en de feature is geïntegreerd, verplaats dan het kaartje naar "Done".
 ** Wanneer alle todos van een bepaalde Userstory af zijn, verplaats de Userstory-kaart dan naar de "Userstories Done" lijst.
+** Als er bugs zijn na het mergen, zet dan een kaartje in de "Bugs" lijst. Deze moet het nummer van de todo hebben.
