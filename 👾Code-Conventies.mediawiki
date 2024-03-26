@@ -6,23 +6,26 @@ __NOTOC__
 
 == Variabelen/functies ==
 * Een lage streep moet voor variabelen die niet in functies gedeclareerd zijn.
-** Properties van een variabele beginnen óók met een lage streep en hebben dezelfde naam als de variabelen.
+** Properties van een variabele beginnen niet met een lage streep, maar hebben dezelfde naam als de variabelen.
 * Alle niet-tijdelijke variabelen moeten bovenaan het document gedeclareerd worden.
-** (code snippet van tijdelijke en niet-tijdelijke variabelen toevoegen)
+** (Code snippet van niet-tijdelijke variabelen)
+::[[https://github.com/KilianB95/Project_Linx/assets/43441605/5b5ab7c5-d99d-4da4-a3ed-ecdc59bd9a2e.png]]
 
-* Tenzij het absoluut nodig is, moet alles private gezet worden (variabelen, functies etc.). Als er iets in de inspector nodig is, dan moet [SerializeField] gebruikt worden. Als je de variabelen aanpasbaar wilt maken in andere scripts, of als je toegang tot variabelen wilt hebben in andere scripts, maak dan een getter/setter aan.
+* Tenzij het absoluut nodig is, moet alles private gezet worden (variabelen, functies, etc.). Als er iets in de inspector nodig is, dan moet [SerializeField] gebruikt worden. Als je de variabelen aanpasbaar wilt maken in andere scripts, of als je toegang tot variabelen wilt hebben in andere scripts, maak dan een getter/setter aan.
 ** Gebruik voor getters/setters properties, tenzij je setter een limiet heeft. Gebruik dan functies.
 ** Als je iets public zet, licht het dan toe in het technisch ontwerp, behalve als dit getter/setters zijn.
-*** (code snippet van getter/setter via properties)
+:::: [[https://github.com/KilianB95/Project_Linx/assets/43441605/e3239ffa-2a2d-4cd7-a6df-b6a31181e79f.png]] [[https://github.com/KilianB95/Project_Linx/assets/43441605/6b329acc-c708-436a-9af1-82db74193502.png]]
 
 * Variabelen van hetzelfde type moeten naast elkaar gedeclareerd worden. Behalve als:
 ** Meerdere variabelen die voor dezelfde mechanic worden gebruikt, zoals een boolean, een int en een string die worden gebruikt voor springen, moeten bij elkaar worden gezet. Declareer deze variabelen met een regel tussen de rest van de variabelen.
 ** (code snippet toevoegen)
 
-* camelCase op variabelen (eerste letter niet een hoofdletter, andere woorden daarna wel). Bijvoorbeeld: _jumpTimer en níét _JumpTimer
-* PascalCase op functies (eerste letter met een hoofdletter). Bijvoorbeeld: _DoubleJump() en níét _doubleJump()
 * If-statements met maar 1 lijn, zonder accolades ( {} ). If-statement met meerdere lijnen wél met accolades.
 ** (code snippet toevoegen)
+
+== Hoofdletters ==
+* camelCase op variabelen (eerste letter niet een hoofdletter, andere woorden daarna wel). Bijvoorbeeld: _jumpTimer en níét _JumpTimer
+* PascalCase op functies (eerste letter met een hoofdletter). Bijvoorbeeld: _DoubleJump() en níét _doubleJump()
 * PascalCase op properties (eerste letter met een hoofdletter).
 
 == Korte code ==
