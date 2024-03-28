@@ -1,40 +1,30 @@
 __NOTOC__
-== Comments ==
-* Het is belangrijk om comments bij je code te hebben. Er hoeven geen comments naast variabelen, tenzij het echt nodig is. Let erop dat de comments kort maar krachtig zijn.
-** Voor comments van 4 of meer regels, gebruik /* */ in plaats van meerdere //
-* Als je functie enorm abstract is en meer uitleg nodig heeft, gebruik dan de [https://learn.microsoft.com/en-us/previous-versions/visualstudio/visual-studio-2010/b2s063f7(v=vs.100) XML-documentatie].
+== 1. Comments ==
+# Het is belangrijk om comments bij je code te hebben. Er hoeven geen comments naast variabelen, tenzij het echt nodig is. Let erop dat de comments kort maar krachtig zijn.
+## Voor comments van 4 of meer regels, gebruik /* */ in plaats van meerdere //
+# Als je functie enorm abstract is en meer uitleg nodig heeft, gebruik dan de [https://learn.microsoft.com/en-us/previous-versions/visualstudio/visual-studio-2010/b2s063f7(v=vs.100) XML-documentatie].
 
-== Variabelen/functies ==
-* Een lage streep moet voor variabelen die niet in functies gedeclareerd zijn.
-** Properties van een variabele beginnen niet met een lage streep, maar hebben dezelfde naam als de variabelen.
-* Alle niet-tijdelijke variabelen moeten bovenaan het document gedeclareerd worden.
-::[[https://github.com/KilianB95/Project_Linx/assets/43441605/56b2e419-96d9-48c4-91dc-9622a14d0be3.png]] [[https://github.com/KilianB95/Project_Linx/assets/43441605/5b5ab7c5-d99d-4da4-a3ed-ecdc59bd9a2e.png]]
+== 2. Variabelen/functies ==
+# Een lage streep moet voor variabelen die niet in functies gedeclareerd zijn.
+## Properties van een variabele beginnen niet met een lage streep, maar hebben dezelfde naam als de variabelen.
+# Alle niet-tijdelijke variabelen moeten bovenaan het document gedeclareerd worden.<br>[[https://github.com/KilianB95/Project_Linx/assets/43441605/56b2e419-96d9-48c4-91dc-9622a14d0be3.png]] [[https://github.com/KilianB95/Project_Linx/assets/43441605/5b5ab7c5-d99d-4da4-a3ed-ecdc59bd9a2e.png]]
+# Tenzij het absoluut nodig is, moet alles private gezet worden (variabelen, functies, etc.). Als er iets in de inspector nodig is, dan moet [SerializeField] gebruikt worden. Als je de variabelen aanpasbaar wilt maken in andere scripts, of als je toegang tot variabelen wilt hebben in andere scripts, maak dan een getter/setter aan.
+## Gebruik voor getters/setters properties, tenzij je setter een limiet heeft. Gebruik dan functies.
+## Als je iets public zet, licht het dan toe in het technisch ontwerp, behalve als dit getter/setters zijn.<br>[[https://github.com/KilianB95/Project_Linx/assets/43441605/e3239ffa-2a2d-4cd7-a6df-b6a31181e79f.png]] [[https://github.com/KilianB95/Project_Linx/assets/43441605/6b329acc-c708-436a-9af1-82db74193502.png]]
+# Variabelen van hetzelfde type moeten naast elkaar gedeclareerd worden. Behalve als:
+## Meerdere variabelen die voor dezelfde mechanic worden gebruikt, zoals een boolean, een int en een string die worden gebruikt voor springen, moeten bij elkaar worden gezet. Declareer deze variabelen met een regel tussen de rest van de variabelen.<br>[[https://github.com/KilianB95/Project_Linx/assets/43441605/092a863a-20b0-44e9-ac07-4547057b4f35.png]] [[https://github.com/KilianB95/Project_Linx/assets/43441605/194b1afb-273d-497e-8254-5a337946fdee.png]]
+# If-statements met maar 1 lijn, zonder accolades ( {} ) en de code moet eronder. If-statement met meerdere lijnen wél met accolades.<br>[[https://github.com/KilianB95/Project_Linx/assets/43441605/d0b24629-9310-404f-bfa3-d97784d9004f.png]]
 
-* Tenzij het absoluut nodig is, moet alles private gezet worden (variabelen, functies, etc.). Als er iets in de inspector nodig is, dan moet [SerializeField] gebruikt worden. Als je de variabelen aanpasbaar wilt maken in andere scripts, of als je toegang tot variabelen wilt hebben in andere scripts, maak dan een getter/setter aan.
-** Gebruik voor getters/setters properties, tenzij je setter een limiet heeft. Gebruik dan functies.
-** Als je iets public zet, licht het dan toe in het technisch ontwerp, behalve als dit getter/setters zijn.
-:::: [[https://github.com/KilianB95/Project_Linx/assets/43441605/e3239ffa-2a2d-4cd7-a6df-b6a31181e79f.png]] [[https://github.com/KilianB95/Project_Linx/assets/43441605/6b329acc-c708-436a-9af1-82db74193502.png]]
+== 3. Hoofdletters ==
+# camelCase op variabelen (eerste letter niet een hoofdletter, andere woorden daarna wel). Bijvoorbeeld: _jumpTimer en níét _JumpTimer
+# PascalCase op functies (eerste letter met een hoofdletter). Bijvoorbeeld: _DoubleJump() en níét _doubleJump()
+# PascalCase op properties (eerste letter met een hoofdletter).
 
-* Variabelen van hetzelfde type moeten naast elkaar gedeclareerd worden. Behalve als:
-** Meerdere variabelen die voor dezelfde mechanic worden gebruikt, zoals een boolean, een int en een string die worden gebruikt voor springen, moeten bij elkaar worden gezet. Declareer deze variabelen met een regel tussen de rest van de variabelen.
-:::: [[https://github.com/KilianB95/Project_Linx/assets/43441605/092a863a-20b0-44e9-ac07-4547057b4f35.png]] [[https://github.com/KilianB95/Project_Linx/assets/43441605/194b1afb-273d-497e-8254-5a337946fdee.png]]
-
-* If-statements met maar 1 lijn, zonder accolades ( {} ) en de code moet eronder. If-statement met meerdere lijnen wél met accolades.
-:: [[https://github.com/KilianB95/Project_Linx/assets/43441605/d0b24629-9310-404f-bfa3-d97784d9004f.png]]
-
-== Hoofdletters ==
-* camelCase op variabelen (eerste letter niet een hoofdletter, andere woorden daarna wel). Bijvoorbeeld: _jumpTimer en níét _JumpTimer
-* PascalCase op functies (eerste letter met een hoofdletter). Bijvoorbeeld: _DoubleJump() en níét _doubleJump()
-* PascalCase op properties (eerste letter met een hoofdletter).
-
-== Korte code ==
+== 4. Korte code ==
 Houd de code zo kort mogelijk. Door bijvoorbeeld:
-* In plaats van <code>_coinsCollected += 1</code>, <code>_coinsCollected++</code> te gebruiken.
-** Wanneer er meer dan 1 moet worden toegevoegd, gebruik dan <code>_coincsCollected += 5</code> in plaats van <code>_coinsCollected = _coincsCollected + 5</code>.
-* Een [https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/conditional-operator ternary operator] in te gebruiken plaats van een if-else statement.
+# In plaats van <code>_coinsCollected += 1</code>, <code>_coinsCollected++</code> te gebruiken.
+## Wanneer er meer dan 1 moet worden toegevoegd, gebruik dan <code>_coincsCollected += 5</code> in plaats van <code>_coinsCollected = _coincsCollected + 5</code>.
+# Een [https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/conditional-operator ternary operator] in te gebruiken plaats van een if-else statement.<br>[[https://github.com/KilianB95/Project_VooDoo_/assets/43441605/b58b7fd6-5fc8-4637-bea2-e93a9a5c1ec4.png]][[https://github.com/KilianB95/Project_VooDoo_/assets/43441605/603fcf49-6a25-4364-b2e2-aa3109d00954.png]]
 
-[[https://github.com/KilianB95/Project_VooDoo_/assets/43441605/b58b7fd6-5fc8-4637-bea2-e93a9a5c1ec4.png]]
-[[https://github.com/KilianB95/Project_VooDoo_/assets/43441605/603fcf49-6a25-4364-b2e2-aa3109d00954.png]]
-
-== Overige conventies ==
-* Gebruik de <code>Awake</code> functie voor <code>GetComponent()</code> of <code>GameObject.Find()</code> in plaats van de <code>Start</code> functie of de inspector.
+== 5. Overige conventies ==
+# Gebruik de <code>Awake</code> functie voor <code>GetComponent()</code> of <code>GameObject.Find()</code> in plaats van de <code>Start</code> functie of de inspector.
