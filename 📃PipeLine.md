@@ -56,8 +56,10 @@ Art:
 
 ### Models:
 
-1.
-2. De models worden geëxport in de .fbx bestand.
+1. de model worden in blender gemodeld.
+2. de model zijn max 2000 poly.
+3. De models worden geëxport in de .fbx bestand.
+4. de models worden in unity geplaatst en dan gepushed in github.
 
 ### export regels:
 1. Nakijken of de origin van de model goed staat.
@@ -66,7 +68,10 @@ Art:
 4. Nakijken of de export settings in blender goed staan.
 
 ### Textures:
-
-### 2D Art:
+1. de textures zijn de format 2000 X 2000
+2. de texture worden geëxport in een .png bestand
+3. de models worden in unity geplaatst en dan gepushed in github.
 
 ### Animaties:
+1. de models worden in blender geanimeert.
+2. de animatie word in github gepushed samen met de model als een .fbx bestand.
