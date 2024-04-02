@@ -77,6 +77,7 @@ Art:
 2. de animatie word in github gepushed samen met de model als een .fbx bestand.
 
 ### UI:
-1.
-2.
-3.
+1. de UI assets worden in photoshop gemaakt.
+2. de maximale grote van de UI assets woord 900 X 500 pixels.
+3.  de assets worden geëxport als een .png bestand
+4. de assets worden geplaatst in unity en worden dan in 2D sprites van gemaakt en daarna gepushed naar github.
