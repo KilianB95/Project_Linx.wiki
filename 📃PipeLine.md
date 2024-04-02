@@ -75,3 +75,8 @@ Art:
 ### Animaties:
 1. de models worden in blender geanimeert.
 2. de animatie word in github gepushed samen met de model als een .fbx bestand.
+
+### UI:
+1.
+2.
+3.
