@@ -84,7 +84,10 @@ Onze game heeft de volgende Systeemeisen:
    ### Ai Vijanden
    Deze Bots zijn de vijanden van de spelers die in de village aanwezig zijn en de locatie beschermen waar het loot zich bevindt.
 
+## Besturing:
+De speler loopt met de WASD-knoppen en richt de camera met de muis. Het spel is third-person, wat betekent dat de camera achter de spel staat. De camera kan niet los van de speler draaien, maar de speler kijkt altijd waar de camera naar richt.
 
+De speler kan schieten met de linkermuisknop en het emote wheel kan opengemaakt worden met Tab. Emotes kunnen worden geselecteerd door erop te klikken wanneer het emote wheel open staat. Met het scrollwiel kan je door de inventarisvakken heen gaan.
 
 ## User Interface:
 
@@ -92,7 +95,3 @@ Onze game heeft de volgende Systeemeisen:
 
 
 ## In Game Art Style:
-
-
-
-## Besturing:
