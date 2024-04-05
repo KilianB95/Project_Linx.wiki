@@ -175,7 +175,7 @@ lisa: Ziek.
 ## 29-3-2024
 Goede vrijdag - vrije dag en maandag 01
 
-02-04-2024
+## 02-04-2024
 stand-up
 jori: schiet mechanic - damage- health - loot
 rick: pipeline document af 
