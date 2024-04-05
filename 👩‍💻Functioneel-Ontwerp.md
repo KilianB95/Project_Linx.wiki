@@ -19,26 +19,31 @@ Onze game heeft de volgende Systeemeisen:
    De reden achter 4 rollen is dat de spelers samen moeten werken, om hun uiteindelijke doel te kunnen bereiken.
    Door deze rollen in acht te nemen forceer je de spelers om goed met elkaar te communiceren en een teambuilding van te maken.
    
-   1. Kapitein
-   2. Slotenkraker
+   1. Tank(Buff)
+   2. Healer
    3. Vechter  
-   4. All-Round
+   4. All-Round (Bots)
+   
+   ### Algemeen voor de rollen
+   Elke rol heeft een zwaard waarmee zij zichzelf kunnen verdedigen en kunnen aanvallen.
+   Daarnaast heeft elke rol een extra tool/ability dat zij hebben die specifiek alleen de rol heeft waarvan zij gebruik maken.
+   Hier onder wordt eruit gelegd wat dat inhoudt en wat zij kunnen per rol.   
 
-   ### Kapitein
-   Kaptein is de leider van de groep.
+   ### Tank
+   Kan kisten in zijn eentje op tillen en kan meer damage incasseren.
 
-   ### Slotenkraker
-   Slotenkraker kraakt de sloten om zo het loot te kunnen krijgen wanneer je een village raid. 
-   Die kan niet vechten alleen hij is sneller en kan beter ontwijken.
+   ### Healer
+   Kan de andere spelers healen doormiddel van eten te gooien op de speler en als er een speler down is.
+   Kan de healer hun reviven doormiddel van ze rum te geven.
 
    ### Vechter
-   Hij kan tegen de vijanden vechten en elimineren, Hij kan wel loot oppakken maar niet de slotenkraken.
-   En hij is wat langzamer dan de Slotenkraker en minder Agile.
+   Hij is de enige die een flintlock draagt en een zwaard en kan zowel closed range vechten als medium/long range. 
+   En kan meer damage doen.
 
-   ### All-Round
-   De All-Round kan een beetje van alles, het is de meest standard optie om te nemen en is handig voor spelers.
-   Die in hun eentje zijn waardoor ze wel het spel kunnen ervaren hoe het bedoeld is om te ervaren. 
-   Deze rol heeft ook minder verantwoordelijkheden.
+   ### All-Round(bots)
+   De allrounder kan eigenlijk alles, dit zit alleen op de bots dat heeft met de reden te maken. 
+   Dat als de speler in zijn eentje in sessie zit altijd het spel kan spelen ongeacht wat.
+   De allround heeft dus alle abilities die elke rol bezit. De speler kan geen allrounder kiezen.
 
 ## Locaties
    ### Village
@@ -62,10 +67,14 @@ Onze game heeft de volgende Systeemeisen:
    Emotes gaan voorkomen in de vorm van emoticons.
    
    ### Ping
+   Via ping kunnen we aantonen waar iets is zoals gevaar, een locatie, een speler die down is of zelfs loot.
+   Via ping kan je dus ook communiceren door de ping te gebruiken maak je gebruik van teamwork omdat elkaar daarmee helpt.
+   Van hey kijk daar is loot we kunnen dat pakken. Daarop kunnen andere spelers dan op anticiperen.
 
 ## Currency
    ### Dukaten
-   Dit is een middel om je upgrades te kopen.
+   Dit is een middel om je upgrades te kopen, dit krijg je als je enemies dood maakt en als je kisten in levert voor geld.
+   Doormiddel van deze currency kan je skins en upgrades kopen.
 
 ## Bots
    ### Ai Vriendelijk
@@ -73,7 +82,7 @@ Onze game heeft de volgende Systeemeisen:
    En om de speler te kunnen helpen.
    
    ### Ai Vijanden
-   Deze Bots zijn de vijanden van de spelers die in de village aanwezig zijn.
+   Deze Bots zijn de vijanden van de spelers die in de village aanwezig zijn en de locatie beschermen waar het loot zich bevindt.
 
 
 
