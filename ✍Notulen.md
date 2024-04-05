@@ -7,6 +7,40 @@
 
 
 # Retrospective
+## Sprint 1:
+   ### Feedback: 
+      * Concept te ambitieus
+      * Co-op doel onduidelijk
+      * Nieuwe spelers hoe die binnenkomen
+      * Wat wel/niet in het eindproduct komt
+      * Blijf bij de kern/core pillars
+      * Core kan en moet beter
+      * Meer art in de presentatie laten zien
+      * Disclaimer progression
+      * Communicatie verbeteren
+      * Realistisch zijn en dingen schrappen die niet haalbaar of te ambitieus zijn
+
+   ### Positieve Retro:
+      * Documentatie gaat beter
+      * Op tijd met prototype maken
+      * In de omstandigheden die we hadden goed mee omgegaan
+      * Beslissingen beter aangehouden
+      * Duidelijke prioriteiten
+ 
+ ### Negatieve Retro:
+     * Deadlines beter 
+     * Betere focus rolverdeling
+     * meer user testen
+     * Allround rol eruit halen(alleen bots kunnen gebruik maken van allround)
+     * Duidelijker overleggen
+
+ ### Core:
+    * Boot/Begin locatie
+    * Rol bord
+    * shop (upgrades)
+    * 1 eiland
+    * Rollen focus/ wat aan elkaar hebt
+    * Victory screen
 
 
 
