@@ -57,9 +57,11 @@ Art:
 ### Models:
 
 1. de model worden in blender gemodeld.
-2. de model zijn max 2000 poly.
-3. De models worden geëxport in de .fbx bestand.
-4. de models worden in unity geplaatst en dan gepushed in github.
+2. grote models zijn min 2000 en max 5000 polys.
+3. medium models zijn min 900 en max 2000 polys.
+4. kleine models zijn min 250 en max 500 polys.
+5. De models worden geëxport in de .fbx bestand.
+6. de models worden in unity geplaatst en dan gepushed in github.
 
 ### export regels:
 1. Nakijken of de origin van de model goed staat.
