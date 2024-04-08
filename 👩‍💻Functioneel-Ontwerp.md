@@ -91,7 +91,12 @@ De speler kan schieten met de linkermuisknop en het emote wheel kan opengemaakt 
 
 ## User Interface:
 
-
+### HUD
+Op de HUD staan een aantal dingen:
+1. Een muntenteller
+2. Een crosshair om te richten
+3. Een experience bar
+4. Een balk die aangeeft wanneer je weer kan schieten
 
 
 ## In Game Art Style:
