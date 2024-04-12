@@ -28,3 +28,28 @@ Met de water shader hebben we twee manieren van onderzocht. Via blender een wate
 
 Hierin hebben wij gekeken naar twee mogelijkheden, de [AI planner](https://docs.unity3d.com/2019.3/Documentation/Manual/com.unity.ai.planner.html) en [NavMeshAgent](https://docs.unity3d.com/ScriptReference/AI.NavMeshAgent.html). AI planner is een tool van Unity zelf die net even anders werkt dan de NavMeshAgent. De AI planner werkt door middel van Visual Scripting, waardoor het coderen voor jezelf wegvalt en dat de controle meer ligt met lijnen en stukken bij elkaar te zetten. De NavMeshAgent is ook van Ynity zelf, alleen daar heb je meer de controle over. Hierbij schrijf je zelf je code en maak je ook gebruik van de inspector om het op de objecten te zetten die het nodig hebben. De NavMeshAgent heeft een eigen ingebouwde pathfinder wat scheelt met extra werk. Deze manier van AI werkt ook met het terrein samen. Je kan het terrein baken waardoor de AI weet dat het zijn grond is waar hij op staat en automatisch wordt gezien of de enemy/friendly bots weten waar ze wel en niet kunnen lopen. Het is makkelijker te implementeren en je kan het gemakelijk uitbreiden om de AI slimmer en beter te maken vergeleken met de AI planner. Functioneel gezien is NavMeshAgent ook veel meer efficiënter dan de AI planner.
 
+# Rollen:
+
+## Gunner:
+De Gunner heeft een geweer, wanneer de speler op de linkermuisknop klikt dan schiet het spel een raycast recht naar voren. Deze raycast kijkt of het een gameobject met de enemy tag raakt en doet dan damage op de enemy. Wanneer de speler schiet, dan wordt er ook een kogelmodel afgeschoten. Dit model komt vanuit het pistool en is alleen visueel.
+
+## Healer:
+Als de speler op de linkermuisknop klikt, dan wordt een voorwerp met een boog naar het doelwit gegooit. Dit gebeurt door middel van een [spline](https://docs.unity3d.com/Packages/com.unity.splines@1.0/manual/getting-started-with-splines.html) (aparte package). Het begin van deze Spline wordt op de speler gezet en het einde op het doelwit. Door middel van een brezier wordt dit een boog gemaakt. De boog wordt dynamisch aangepast gebaseerd op hoe ver weg de speler is van het doelwit. De x-waarde van de TangentOut (dit bepaald hoe de boog eruitziet) is de afstand tussen de speler en het doelwit gedeeld door 10, terwijl de y- en z-waardes de afstand tussen de speler en het doelwit gedeeld door 2 is.
+
+De crosshair van de healer wordt automatisch gezet op de dichtsbijzijnde friendly bij de crosshair. Het script (HealTargeter.cs) zet alle spelers in een list. Het script kijkt bij elke friendly of deze zichtbaar is en of deze niet verder is dan de maximale afstand (zodat de speler niet iemand aan de andere kant van de wereld kan genezen). Daarna wordt de afstand tussen de friendly (op het scherm, niet in de wereld) en de crosshair gepakt. Het spel kijkt dan of de friendly dichterbij de minimale afstand is. Deze minimale afstand wordt als eerst op oneindig gezet, maar daarna wordt deze gezet naar de afstand tussen friendly en crosshair die hiervoor is berekent. Hierdoor kijkt het script of de volgende friendly in de List dichterbij is dan de vorige. Uiteindelijk wordt de allerkleinste dan hieruit gepakt. Het spel kijkt ook of de friendly niet verder is dan de maximale afstand tussen de friendly en crosshair.
+
+Als deze vorige 2 checks dan juist zijn, dan wordt de dichtsbijzijnde speler teruggegeven. Deze wordt vervolgens opgeslagen in een variabele dat het projectielscript ook gebruikt.
+
+### Crosshair targeting flowchart
+```mermaid
+flowchart TD;
+    A(Begin for loop)-->B(Pak friendly uit List);
+    B-->C(Is friendly zichtbaar en dichtbij genoeg?);
+    C-->|Ja op beide|D(Bereken afstand tussen friendly op scherm en crosshair);
+    C-->|Nee op één of meer|B;
+    D-->E(Is afstand minder dan minimale afstand van crosshair af en minder dan afstand tussen crosshair en vorig friendly?);
+    E-->|Ja op beide|F(Zet de minimale afstand tussen crosshair en vorige friendly naar de afstand tussen deze friendly en crosshair);
+    E-->|Nee op één of meer|B;
+    F-->G(Eindig for loop)
+    G-->H(Geef het gameobject terug dat het dichtsbijzijnde was)
+```
