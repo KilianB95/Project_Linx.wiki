@@ -53,3 +53,8 @@ flowchart TD;
     F-->G(Eindig for loop)
     G-->H(Geef het gameobject terug dat het dichtsbijzijnde was)
 ```
+
+# UI
+## Emote Wheel:
+
+## Upgrade Shop:
