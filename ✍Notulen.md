@@ -254,3 +254,321 @@ stand-down
 * nils: Thuiswerken
 * marcellus: Probleem met huizen placeholders opgelost, begin aan kasteel
 * lisa: Placeholders skin selector, sprint review presentatie gemaakt
+
+## 05-04-2024
+stand-up
+* SPRINT REVIEW 1    
+* retrospective & sprint planning.
+* 9.40  geen tijd gehad voor een stand up
+
+
+## 08-04-2024
+stand-up (begin sprint 2)
+* jori: rollen beginnen te werken, inventory. 
+* rick: aan de upgrade shop werken. 
+* kilian: aan AI werken. 
+* daney: skin selector 
+
+* anas: ziek
+* nils: base models enemy modellen
+* marcellus: gebouwen modellen
+* lisa: Gaat vandaag aan UI werken vanaf thuis.
+
+stand-down
+* jori: inventory is af en een van de rollen ook
+* rick: Basis upgrade shop af en pipeline af
+* kilian: ziek
+* daney: onbekend
+
+* anas: ziek
+* nils: base character gemaakt
+* marcellus: huizen en kasteel verder gemaakt, en in unity gepushed
+* lisa: vanuit huis UI-assets gemaakt en gestuurd 
+
+## 09-04-2024
+stand-up
+* jori: verder aan de rollen.
+* rick: code van de upgradeshop updaten, ui
+* kilian: AI verder verbeteren, terrain 
+* daney: ziek
+
+* anas: wapens verder
+* nils: character model
+* marcellus: Verder werken model ship
+* lisa:  UI start van de emotes 
+
+stand-down
+* jori: aan de rollen gewerkt.
+* rick:basis van de upgradeshop gedaan
+* kilian: AI en start GOAP 
+* daney: ziek 
+
+* anas: wapens af en start char
+* nils: char 3d geweer en start rollenbord
+* marcellus: aan 3d schip gewerkt. ziek naar huis gegaan
+* lisa: schetsen emotes af & klantcontact
+
+## 11-04-2024
+stand-up
+* jori: rollen 
+* rick: concept side quests 
+* kilian: goap (bots)
+* daney: ziek (huisarts/gevallen)
+
+* anas: ziek / suikerfeest
+* nils: character 
+* marcellus: ship model /  chest
+* lisa: emotes en de animatie daarvan
+
+stand-down
+* jori: Rollen bijna af. Gunner is af, medic is bijna af, tank nog niet. 
+* rick: Research sidequests uitgewerkt. Upgrade shop bijna af. 
+* kilian: verder aan GOAP, progressie is gemaakt 
+* daney: Ziek
+
+* anas: verlof
+* nils: Character varianten gemaakt/ outfits. 
+* marcellus: kist gemaakt en in unity gezet. En nu de meer zeldzame versies maken.
+* lisa: Final selection emotes af. En morgen animeren. 
+
+## 12-04-2024
+stand-up
+* jori: Documentatie + bug fixes
+* rick: Verder met upgradeshop
+* kilian: Verder met goap
+* daney: Ziek
+
+* anas: Verlof
+* nils: Characters/props
+* marcellus: Werken aan kisten/huizen modellen 
+* lisa: Emotes animeren (spritesheet)
+
+stand-down
+* jori: Documentatie gedaan 
+* rick: upgrade shop afgemaakt
+* kilian: GOAP mee gestopt, dus AI opgepakt.
+* daney: Ziek
+
+* anas: Verlof
+* nils: Placeholders rollen af. en extra vis assets.
+* marcellus: Kisten assets af en onderzoek gedaan naar huizen
+* lisa: 2 emotes geanimeerd. En spritesheets gemaakt.
+
+## 15-04-2024
+stand-up
+* jori: Later
+* rick: Side Quest Concept
+* kilian: AI verder werken. en overleggen over side quest research en concept
+* daney:Broken
+
+* anas: Later
+* nils: Verder werken aan character of props
+* marcellus: Huizen verder modelleren
+* lisa: Animeren van de emotes
+
+
+
+
+stand-down
+* jori: aan het rollenbord gewerkt en met Killian gewerkt
+* rick: shop upgrade dingen gefixed, side quests concept 
+* kilian: verder gewerkt aan AI en aan terrein. 
+* daney: ziek
+
+* anas: wapens gepushed, character animaties
+* nils: 4 verschillende props gemaakt en gepushed, haven verbeterd, 
+* marcellus: progressie huis gemaakt, beginnetje vfx
+* lisa: een animatie gemaakt en verder met de volgende
+
+## 16-04-2024
+stand-up
+* jori: Ziek
+* rick: Side Quest Concept
+* kilian: verder werken aan AI en terrain
+* daney:Broken
+
+* anas: verder gaan met karakter animaties
+* nils: props maken en onderzoek sky box
+* marcellus: onderzoek naar VFX
+* lisa: verder met emotes animeren
+
+
+
+
+stand-down
+* jori: Ziek
+* rick: visueele concept side quests. gedocumenteerd
+* kilian: Ziek
+* daney: 
+
+* anas: karakters geimporteerd in mixamo en animaties gedownload
+* nils: props gemaakt shop concept gemaakt en skybox bekeken 
+* marcellus: onderzoek gedaan hit vfx
+* lisa: animatie af, 5 van de 6 af
+
+
+
+
+
+
+## 18-04-2024
+stand-up
+* jori: Verder met rollen en rollenbord
+* rick: Technisch concept sidequests
+* kilian: Verder met terrein
+* daney:Broken
+
+* anas: Karakter animeren
+* nils: Later/ aan skybox werken
+* marcellus: Verder met hit VFX
+* lisa: Emotes animeren
+
+
+
+
+stand-down
+* jori: Verder aan rollenbord en de rollen zelf
+* rick: Concept sidequest afgemaakt en begin aan in Unity maken
+* kilian: Terrein gewerkt en playermodels geïmplementeerd
+
+* anas: Animatie van dorpelingen gemaakt, alleen pushen
+* nils: Skybox gemaakt en assets gepushed
+* marcellus: Damage en healing VFX gemaakt/gepushed, gebouwen geüpdatet
+* lisa: 1 animatie af en 2de bijna af
+
+## 19-04-2024
+stand-up
+* jori: Rollen
+* rick: Sidequest
+* kilian: Thuiswerken
+* daney:Broken
+
+* anas: Thuiswerken
+* nils: Ziek
+* marcellus: Ziek
+* lisa: Laatste Animatie afmaken en goed in unity inleveren en sliced
+
+
+
+
+
+stand-down
+* jori: Vissen geïmplementeerd in Healer rol
+* rick: Verder gewerkt aan sidequests, helpen met ideeën upgrade icoontjes
+* kilian: Thuiswerken
+* daney: Broken
+
+* anas: Thuiswerken
+* nils: Ziek
+* marcellus: Ziek
+* lisa: Animaties emotes afgemaakt en in Unity gezet
+
+## 22-04-2024
+stand-up
+* jori: Inventory kist pickup
+* rick: Upgradeshop integreren
+* kilian: Victory screen
+* daney:Broken
+
+* anas: Later
+* nils: Upgradeshop UI Rick helpen
+* marcellus: Naar modellen schip + huizen
+* lisa: Examen + upgradeshop UI
+
+
+stand-down
+* jori:  Inventory af, tank rol af
+* rick: samen met jori integratie van upgrade shop, nu bezig met ui
+* kilian: samen met jori gewerkt
+* daney: broken
+
+* anas: afwezig 
+* nils: Props gemaakt
+* marcellus: huizen en schip geregeld
+* lisa: 2 van de 3 icons gemaakt en overleggen. 
+
+
+
+
+
+
+
+
+
+## 23-04-2024
+stand-up
+* jori: prototype bouwen (rollen)
+* rick: Upgrade Shop (wachten op player properties)
+* kilian: prototype bouwen.
+
+* anas:  ?
+* nils: env assets (gras etc) 3d sprintje
+* marcellus: muziek/audio
+* lisa: art sheets voor in de PP (🙂proepbaar)
+
+
+
+
+stand-down
+* jori:  Prototype aan gewerkt
+* rick: Integratie upgrade shop en merch(endise)
+* kilian: Prototype gewerkt
+
+* anas: Wapens geüpdatet en nieuwe icoontjes gemaakt
+* nils: Nieuwe assets gemaakt + art sheets, Characters verbeterd
+* marcellus: Audio opgezocht en in unity gepushed, muntje gemaakt
+* lisa: Emote wheel ingeleverd en gestart aan de presentatie sprint review
+
+
+## 25-04-2024
+stand-up
+* jori: Prototype
+* rick: Verder aan sidequests
+* kilian: Prototype, user test en praten over piraten
+
+* anas: Assets
+* nils: Environment assets + usertest
+* marcellus: Extra loot assets
+* lisa: mee helpen waar nodig
+
+
+
+
+
+
+stand-down
+* jori: Aan prototype gewerkt
+* rick: verder aan de side quest gewerkt(niet verder gekomen)
+* kilian: 
+
+* anas: aan vuur shader gewerkt (nog niet af)
+* nils: grassprietje pngs gemaakt, extra palmboom asset gemaakt.
+* marcellus: Extra loot treasure assets gemodeld.
+* lisa: tutorial gemaakt, titel verbeterd, rollen iconen en de presentatie.
+
+## 06-05-2024
+stand-up
+* jori: Rollen implementeren
+* rick: Verder aan sidequests
+* kilian: Documentatie
+
+* anas: Later
+* nils: Gras sprites, shopmodel
+* marcellus: Kist model
+* lisa: Victory screen/sidequest UI afronden
+
+
+
+
+
+
+stand-down
+* jori:
+* rick:
+* kilian: 
+
+* anas: 
+* nils:
+* marcellus: 
+* lisa: 
+
