@@ -1,7 +1,7 @@
 # TODO: 
 * User interface:
-** Speler header
-** Upgradeshop
+* * Speler header
+* * Upgradeshop
 * Sidequests
 * Wave systeem
 
