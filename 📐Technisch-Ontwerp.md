@@ -7,7 +7,7 @@ Uiteindelijk is gekozen voor de InputManager, omdat deze makkelijker te gebruike
 
 Verder wordt een [CharacterController](https://docs.unity3d.com/ScriptReference/CharacterController.html ) gebruikt. De CharacterController heeft dingen zoals een ingebouwde check of de speler op de grond staat (dit bespaart veel tijd met tags op alle objecten te zetten) en een systeem voor traptredes.
 
-[Afbeelding van player movement script die Input Manager gebruikt]
+![image](https://github.com/KilianB95/Project_Linx/assets/43441605/db6f08b0-9198-4bd7-bf77-e3b1bd36848d)
 
 ## Save file
 Er zijn twee soorten save files onderzocht, PlayerPrefs en JSON (de enige andere optie waren plugins). PlayerPrefs is ingebouwd door Unity, maar uiteindelijk is voor JSON gekozen omdat we met JSON wat moeilijkere datatypes kunnen opslaan. PlayerPrefs slaat ook dingen op in het Windows register, wat problemen kan veroorzaken als de savedata erg groot wordt.
