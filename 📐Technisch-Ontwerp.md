@@ -33,6 +33,9 @@ Hierin hebben wij bekeken naar 2 verschillende mogelijkheden, GOAP en NavMeshAge
 ## Gunner:
 De Gunner heeft een geweer, wanneer de speler op de linkermuisknop klikt dan schiet het spel een raycast recht naar voren. Deze raycast kijkt of het een gameobject met de enemy tag raakt en doet dan damage op de enemy. Wanneer de speler schiet, dan wordt er ook een kogelmodel afgeschoten. Dit model komt vanuit het pistool en is alleen visueel.
 
+![image](https://github.com/KilianB95/Project_Linx/assets/43441605/86eb6226-f6a7-451a-aae8-0d22b00b4efa)
+
+
 ## Healer:
 Als de speler op de linkermuisknop klikt, dan wordt een voorwerp met een boog naar het doelwit gegooit. Dit gebeurt door middel van een [spline](https://docs.unity3d.com/Packages/com.unity.splines@1.0/manual/getting-started-with-splines.html) (aparte package). Het begin van deze Spline wordt op de speler gezet en het einde op het doelwit. Door middel van een brezier wordt dit een boog gemaakt. De boog wordt dynamisch aangepast gebaseerd op hoe ver weg de speler is van het doelwit. De x-waarde van de TangentOut (dit bepaald hoe de boog eruitziet) is de afstand tussen de speler en het doelwit gedeeld door 10, terwijl de y- en z-waardes de afstand tussen de speler en het doelwit gedeeld door 2 is.
 
@@ -53,6 +56,21 @@ flowchart TD;
     F-->G(Eindig for loop)
     G-->H(Geef het gameobject terug dat het dichtsbijzijnde was)
 ```
+<details>
+
+<summary> Heal targeter code snippet </summary>
+
+![image](https://github.com/KilianB95/Project_Linx/assets/43441605/f9a4423a-35c8-4f62-bd1d-9d6ab31b587f)
+
+</details>
+
+<details>
+
+<summary> Spline code snippet </summary>
+
+![image](https://github.com/KilianB95/Project_Linx/assets/43441605/b0878521-ece0-493b-9ad8-8c5805bfad8a)
+
+</details>
 
 # UI
 ## Emote Wheel:
