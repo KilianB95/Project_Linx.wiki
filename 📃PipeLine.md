@@ -28,7 +28,7 @@ Art:
 
 ### Git branch en unity scene:
 1. Via Github Desktop wordt er een nieuwe branch aangemaakt dat overerft van de `Prototype` branch.
-2. De benaming van de branch is als volgt: voor development is het `Feature_NaamVanFeature`, voor art is het: `Art_NaamVanArt`.
+2. De benaming van de branch is als volgt: voor development is het `Feature_NaamVanFeature`, voor art is het: `Art_NaamVanArt`, voor de usertest feedback is het 'Feedback_naamvanfeedbackfeature'.
 3. In Unity wordt een Scene gemaakt in de scene folder of een subfolder in de scene folder.
 4. De benaming van de scene wordt hetzelfde als de branch waar in gewerkt word.
 
