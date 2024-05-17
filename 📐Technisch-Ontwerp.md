@@ -75,6 +75,10 @@ flowchart TD;
 # UI
 ## Emote Wheel:
 
+
 ## Upgrade Shop:
 De speler kan in de upgrade shop attributen verbeteren door met een bepaald aantal coins die hij/zij heeft opgepakt tijdens het spelen.
 De upgrades hebben allemaal een eigen cost, bijvoorbeeld een upgrade voor health cost 10 coins en een upgrade voor damage cost 3, zodra een upgrade is gekocht word de nieuwe value van de attribuut opgeslagen in de playerdata op deze manier word de verandering onthouden in de game waardoor er geen data verloren gaat als je de game afsluit.
+
+## Side-Quest:
+De speler kan extra quests doen tijdens het spelen van de game extra rewards te krijgen (coins) om met de extrarewards weer dingen te kunnen kopen in de ingame shop, er zijn 3 type side-quests (kill, heal en collecting quests) de quest worden op start van de game random gekozen.
