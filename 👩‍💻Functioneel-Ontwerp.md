@@ -3,7 +3,6 @@
 * * Speler header
 * * Upgradeshop
 * Sidequests
-* Wave systeem
 
 # Functioneel ontwerp
 ### Kiel halen
@@ -36,7 +35,7 @@ Onze game heeft de volgende systeemeisen:
    Heeft meer plek in zijn inventaris en neemt minder schade van vijanden.
 
    ### Healer
-   Kan andere spelers geezen door middel van eten op ze te gooien. Wanneer een speler dood gaat, kan de genezer ze opnieuwe tot leven brengen.
+   Kan andere spelers geezen door middel van eten op ze te gooien. Wanneer een speler dood gaat, kan de genezer ze opnieuw tot leven brengen.
 
    ### Vechter
    De vechter is de enige die op afstand kan vechten met de vijanden door middel van een pistool.
