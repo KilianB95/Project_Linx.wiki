@@ -76,7 +76,8 @@ flowchart TD;
 ## Emote Wheel:
 De speler gebruikt de emote wheel om emotes op te roepen, door op tab te drukken zodat er een wiel met emotes op het scherm komt en een emote kan kiezen zodat hij/zij met andere spelers kan communiceren.
 
-![AccesEmoteWheel](https://github.com/KilianB95/Project_Linx/assets/70955143/4692018b-42c6-45e9-acdf-78efdd8f8d3a)
+![AccesEmoteWheel](https://github.com/KilianB95/Project_Linx/assets/70955143/86483265-f5c0-4410-96c3-5e71db5d89f8)
+
 
 hier word de de duratie van dat de emote te zien is en word de animatie die bij de emote hoort ook afgespeeld
 
