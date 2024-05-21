@@ -80,6 +80,12 @@ De speler gebruikt de emote wheel om emotes op te roepen, door op tab te drukken
 De speler kan in de upgrade shop attributen verbeteren door met een bepaald aantal coins die hij/zij heeft opgepakt tijdens het spelen.
 De upgrades hebben allemaal een eigen cost, bijvoorbeeld een upgrade voor health cost 10 coins en een upgrade voor damage cost 3, zodra een upgrade is gekocht word de nieuwe value van de attribuut opgeslagen in de playerdata op deze manier word de verandering onthouden in de game waardoor er geen data verloren gaat als je de game afsluit.
 
+![UpgradeShop](https://github.com/KilianB95/Project_Linx/assets/70955143/1c1a5e6b-8fc3-4192-b126-2298488f6b96)
+
+![UpgradeShop2](https://github.com/KilianB95/Project_Linx/assets/70955143/317b6dd6-6326-459c-9176-4add208234d5)
+
+
+
 ## Side-Quest:
 De speler kan extra quests doen tijdens het spelen van de game extra rewards te krijgen (coins) om met de extrarewards weer dingen te kunnen kopen in de ingame shop, er zijn 3 type side-quests (kill, heal en collecting quests) de quest worden op start van de game random gekozen.
 in de SideQuestSystem worden alle value van welke type quests en of er al een 3 quests active zijn 
