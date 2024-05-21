@@ -78,9 +78,6 @@ De speler gebruikt de emote wheel om emotes op te roepen, door op tab te drukken
 
 ![AccesEmoteWheel](https://github.com/KilianB95/Project_Linx/assets/70955143/86483265-f5c0-4410-96c3-5e71db5d89f8)
 
-
-hier word de de duratie van dat de emote te zien is en word de animatie die bij de emote hoort ook afgespeeld
-
 ![EmoteBubble](https://github.com/KilianB95/Project_Linx/assets/70955143/a875b42f-20ca-46cd-acfe-3b191881d3dc)
 
 
