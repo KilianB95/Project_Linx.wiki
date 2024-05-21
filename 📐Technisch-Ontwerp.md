@@ -82,3 +82,13 @@ De upgrades hebben allemaal een eigen cost, bijvoorbeeld een upgrade voor health
 
 ## Side-Quest:
 De speler kan extra quests doen tijdens het spelen van de game extra rewards te krijgen (coins) om met de extrarewards weer dingen te kunnen kopen in de ingame shop, er zijn 3 type side-quests (kill, heal en collecting quests) de quest worden op start van de game random gekozen.
+in de SideQuestSystem worden alle value van welke type quests en of er al een 3 quests active zijn 
+
+![SideQuestSystem](https://github.com/KilianB95/Project_Linx/assets/70955143/68d7a598-9d20-4f52-b3f5-0fa06ee60fbe)
+
+in de ActiveQuest worden de quest gerandomiseerd en word er gekeken of er progress word gemaakt met de quests die active zijn
+
+![ActiveQuest1](https://github.com/KilianB95/Project_Linx/assets/70955143/fbf80b49-0d43-434e-97b1-75431aa0d128)
+
+
+![ActiveQuest2](https://github.com/KilianB95/Project_Linx/assets/70955143/882ca480-80bc-448d-954a-fa04c9c4f287)
