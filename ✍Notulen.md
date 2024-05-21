@@ -1,12 +1,19 @@
 # Sprint Refinement
-
+Staat in het TrelloBord
 
 
 # Sprint Planning
-
+Staat in het TrelloBord
 
 
 # Retrospective
+## Sprint 1:
+
+## Sprint 2:
+
+## Sprint 3:
+
+
 ## Sprint 1:
    ### Feedback: 
       * Concept te ambitieus
