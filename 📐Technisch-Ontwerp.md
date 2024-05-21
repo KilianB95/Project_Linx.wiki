@@ -80,7 +80,8 @@ De speler gebruikt de emote wheel om emotes op te roepen, door op tab te drukken
 
 hier word de de duratie van dat de emote te zien is en word de animatie die bij de emote hoort ook afgespeeld
 
-![EmoteBubble](https://github.com/KilianB95/Project_Linx/assets/70955143/69927770-effd-4355-883a-46803628adb3)
+![EmoteBubble](https://github.com/KilianB95/Project_Linx/assets/70955143/a875b42f-20ca-46cd-acfe-3b191881d3dc)
+
 
 
 ## Upgrade Shop:
