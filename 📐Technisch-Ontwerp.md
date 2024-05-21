@@ -74,7 +74,7 @@ flowchart TD;
 
 # UI
 ## Emote Wheel:
-
+De speler gebruikt de emote wheel om emotes op te roepen, door op tab te drukken zodat er een wiel met emotes op het scherm komt en een emote kan kiezen zodat hij/zij met andere spelers kan communiceren.
 
 ## Upgrade Shop:
 De speler kan in de upgrade shop attributen verbeteren door met een bepaald aantal coins die hij/zij heeft opgepakt tijdens het spelen.
