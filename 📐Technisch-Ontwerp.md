@@ -20,10 +20,10 @@ Dingen in het Windows register op te slaan is ook niet handig voor multiplayer s
 
 Er zijn twee manieren onderzocht voor het spawnen van objecten: instantiëren en Object Pooling. Instantiëren is een manier van het object spawnen zonder dat het object al in de game staat, wat voor performance issues kan zorgen na mate het vaker wordt geïnstantieerd. Object Pooling is een manier van objects spawnen waarbij het spel ze gelijk in de game zet wanneer het spel aan wordt gezet en dan onmiddelijk uitgezet wordt. Wanneer deze objecten dan nodig zijn worden ze aangezet en wanneer ze niet meer nodig zijn worden ze weer uitgezet.
 
-Om de performance redenen hebben wij gekozen voor Object Pooling. Object Pooling wordt door veel verschillende dingen gebruikt, zoals vijanden, munten, kogels, etc.
+Om performance redenen hebben wij gekozen voor Object Pooling. Object Pooling wordt door veel verschillende dingen gebruikt, zoals vijanden, munten, kogels, etc.
 
-Er is een onzichtbaar gameobject in de scene gezet en daar staat een script. Daar zet je de prefabs in en het aantal dat ingespawned moet worden.
-En wanneer de game aangezet word, worden deze gameobjecten ingeladen in de game, dan staan ze nog op non-actief, totdat ze worden aangeroepen om ingespawned te worden. Bijvoorbeeld als je een muntje hebt de muntjes worden pas zichtbaar op het moment dat de enemy is uitgeschakeld en wanneer je ze oppakt heb je ze in bezit. Dan krijgt de speler een value met hoeveel muntjes die heeft en de muntjes die dus zichtbaar waren worden weer van actief op non-actief gezet. Zodat ze herbruikbaar zijn voor als er weer een enemy of meerdere enemies worden uitgeschakeld.
+Er is een onzichtbaar GameObject in de scene gezet en daar staat het script op. In de inspector zet je de prefab erin en het aantal dat ingespawned moet worden.
+Wanneer het spel aangezet wordt, worden deze gameobjecten ingeladen in het spel en worden dan op inactief gezet totdat ze worden aangeroepen. Wanneer een vijand doodgaat, dan worden de muntobjecten aangeroepen en worden ze zichtbaar gemaakt. Wanneer de muntjes aangeraakt worden, worden ze weer op inactief gezet. Hierdoor zijn al deze objecten steeds opnieuw bruikbaar en hoeven er bijna nooit objecten geïnstanteerd te worden. Uit voorzorg worden er wel extra objecten geïnstanteerd wanneer er geen inactieve objecten meer over zijn. Hierdoor kan de speler bijvoorbeeld nooit een vijand doden zonder dat er muntjes op de grond vallen.
 
 <details>
 
@@ -43,7 +43,9 @@ En wanneer de game aangezet word, worden deze gameobjecten ingeladen in de game,
 
 ## Water Shader
 
-Met de water shader hebben we twee manieren onderzocht. Via Blender een water shader te maken en die dan te implementeren in Unity of gebruik maken van graphics programming. We hebben gekozen voor graphics programming, omdat dit beter is voor de performance van het spel. Het was makkelijker om deze van lagere kwaliteit te maken dan als je een model met Blender maakt. Daar zit je vast aan de polygonen en de shaders die een grote impact op performance hebben. De shader werkt best simpel je hebt 3 punten een punt a , b en een c, die 3 punten worden via code lijnen naar elkaar toegetrokken wat een driehoek maakt waardoor je op 1 vierkant 3 driehoeken hebt zitten die krijgen noise effect dat noise effect wordt via value's naar beneden gehaald. Waardoor je een een golvend effect krijgt en dat wordt uitgebreid op de lengte en breedte waardoor het effect smoother wordt. De shader wordt daarnaast ook pas aangeroepen als de game start, dan staat het water shader er gelijk in, hieronder zal ik ook laten zien met code snippets hoe het in elkaar zit qua code.
+Met de water shader hebben we twee manieren onderzocht. Via Blender een water shader te maken en die dan te implementeren in Unity of gebruik maken van graphics programming. We hebben gekozen voor graphics programming, omdat dit beter is voor de performance van het spel. Het was makkelijker om deze van lagere kwaliteit te maken dan als je een model met Blender maakt. Daar zit je vast aan de polygonen en de shaders die een grote impact op performance hebben. 
+
+De shader werkt door 3 punten via code lijnen naar elkaar te trekken, waardoor een driehoek onstaat. Op 1 vierkant staan 2 driehoeken die een noise effect krijgen, dat noise effect zorgt ervoor dat het een golvend effect krijgt. Dat effect wordt uitgebreid op de lengte en breedte waardoor het effect smooth wordt. De shader wordt daarnaast ook pas aangeroepen als de game start, in plaats van altijd aan.
 
 <details>
 
@@ -71,12 +73,11 @@ NavMeshAgent is een ingebouwd systeem in Unity zelf. Dit systeem is juist heel f
 
 We hebben uiteindelijk gekozen voor de NavMeshAgent puur omdat het gemakkelijker is, beter te begrijpen is en beter toe te passen is dan de GOAP. GOAP was te lastig om toe te passen voor dit project. We hebben het nagelopen en het zou meer tijd van ons vergen dan we eigenlijk hebben. Daarom hebben we gekozen voor de NavMeshAgent waardoor we toch verder zijn gekomen om een functioneel spel te hebben met enemy en friendly AI. 
 
-Hoe werkt de NavMeshAgent, dit is een ingebouwde package in Unity zelf. Als je er gebruik van maakt moet er een NavMeshAgent op het terrein staan van waar de enemies, friendlies en de speler opstaan, daarmee kan je de vloer mee baken waardoor je area's krijgt waar er op gelopen kan worden, dat heeft te maken met de steilheid van bijvoorbeeld een heuvel, berg of als er objecten in staan zoals huizen, stenen, bomen etc... de enemies en friendlies krijgen ook een NavMeshAgent alleen die heeft een net andere betekenis, deze is er om te begrijpen waar en hoe ze kunnen lopen. zelf via code ga je er dieper op in en maak je het uitgebreider waardoor de ai completer gemaakt wordt en de functionaliteiten in toegepast worden. Daarnaast komt er ook bij kijken de NavMeshAgent obstacle, deze staan op de stenen, bomen , huizen etc... dit geeft aan voor de ai dat dit een obstacle is wat in de weg staat en niet door heen gelopen kan worden en dat er een pad om heen gemaakt moet worden. De ai maakt ook willekeurig zijn eigen pad wat toegepast is door middel van code.
-Hieronder laat ik een paar code snippets zien hoe de ai werkt en hoe hun functionaliteiten ervan zijn.
+De NavMeshAgent moet op het terrein staatn waar de enemies, friendlies en de speler op staan. Daarmee kan je de vloer baken waardoor je gebieden krijgt waar op gelopen kan worden door de AI. Dat heeft te maken met de steilheid van bijvoorbeeld het terrein, of als er objecten in staan zoals huizen, stenen, bomen, etc. De enemies en friendlies krijgen ook een NavMeshAgent, alleen die heeft een net andere betekenis. Deze is er om te begrijpen waar en hoe ze kunnen lopen. Zelf via code ga je er dieper op in en maak je het uitgebreider waardoor de ai completer gemaakt wordt en de functionaliteiten in toegepast worden. Bijvoorbeeld, de AI kijkt om de speler binnen de afstand staat waar hij de speler kan "zien". Zo ja, dan lopen ze op de speler af en als ze dan dichtbij genoeg zijn vallen ze de speler aan. Daarnaast komt er ook een NavMeshAgent bij kijken. Deze staan op de obstakels en dit geeft aan voor de ai dat dit een obstakel is wat in de weg staat en niet doorheen gelopen kan worden. De AI maakt er dan een pad omheen. De AI maakt ook willekeurig zijn eigen pad wat toegepast is door middel van code.
 
 <details>
 
-<summary> Enemy ai code snippet </summary>
+<summary> Enemy AI code snippet </summary>
 
 ![image](https://github.com/KilianB95/Project_Linx/assets/70953273/ee1c0585-5974-4ccb-a09c-c4d1d0f0a199)
 
@@ -84,7 +85,7 @@ Hieronder laat ik een paar code snippets zien hoe de ai werkt en hoe hun functio
 
 <details>
 
-<summary> Friendly ai code snippet </summary>
+<summary> Friendly AI code snippet </summary>
 
 ![image](https://github.com/KilianB95/Project_Linx/assets/70953273/26ffd21e-6178-466f-8d7b-f537c4b5cd6a)
 
