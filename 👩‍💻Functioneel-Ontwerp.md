@@ -106,5 +106,6 @@ Boven de speler staan een aantal dingen:
 4. Het icoontje van de huidige rol.
 
 ## In Game Art Style:
+Informatie over de Art Style staat hierin de styleguide.
 
 [Styleguide_pirates.pdf](https://github.com/KilianB95/Project_Linx/files/15416807/Styleguide_pirates.pdf)
