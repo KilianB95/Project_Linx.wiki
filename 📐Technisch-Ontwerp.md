@@ -18,15 +18,32 @@ Dingen in het Windows register op te slaan is ook niet handig voor multiplayer s
 
 ## Object Pooling
 
-Er zijn twee manieren onderzocht voor het spawnen van objecten: instantiëren en Object Pooling. Instantiëren is een manier van het object spawnen zonder dat het object al in de game staat, wat voor performance issues kan zorgen na mate het vaker wordt geïnstantieerd. Alleen wegens deze reden hebben wij al gekozen voor Object Pooling, omdat het efficiënter is en de objecten staan van te voren al in de game waardoor je de objecten niet hoeft te instantieren maar dat je de objecten actief of inactief zet. Dat is beter voor de performance, omdat je hierdoor geen lag spikes krijgt. Object Pooling kan voor veel verschillende dingen worden gebruikt, zoals vijanden, munten, kogels, etc.
+Er zijn twee manieren onderzocht voor het spawnen van objecten: instantiëren en Object Pooling. Instantiëren is een manier van het object spawnen zonder dat het object al in de game staat, wat voor performance issues kan zorgen na mate het vaker wordt geïnstantieerd. Object Pooling is een manier van objects spawnen waarbij het spel ze gelijk in de game zet wanneer het spel aan wordt gezet en dan onmiddelijk uitgezet wordt. Wanneer deze objecten dan nodig zijn worden ze aangezet en wanneer ze niet meer nodig zijn worden ze weer uitgezet.
+
+Om de performance redenen hebben wij gekozen voor Object Pooling. Object Pooling wordt door veel verschillende dingen gebruikt, zoals vijanden, munten, kogels, etc.
 
 ## Water Shader
 
-Met de water shader hebben we twee manieren van onderzocht. Via blender een water shader te maken en die dan te implementeren in Unity of gebruik maken van graphics programming. We gekozen voor graphics programming, de reden die hierachter zit heeft te maken met performance. Het was makkelijker om deze van lagere kwaliteit te maken. Als je een model met Blender maakt zit je vast aan de polygonen en de shaders. De shaders maken het ook zwaar voor het spel, vooral als je te maken hebt met een 5 seconden in laadtijd. Hierom werd de keuze gemaakt om graphics programming  te gebruiken waarmee we de shader qua performance impact naar beneden kunnen halen. Het werkt efficienter geeft veel minder probleme met performance. Om dit na te checken hebben we ook gebruik gemaakt van de ingebouwde [profiler](https://docs.unity3d.com/Manual/Profiler.html) die in Unity zelf zit en konden hierdoor makkelijk kijken of het een enorme impact heeft gehad op performance.
+Met de water shader hebben we twee manieren onderzocht. Via Blender een water shader te maken en die dan te implementeren in Unity of gebruik maken van graphics programming. We hebben gekozen voor graphics programming, omdat dit beter is voor de performance van het spel. Het was makkelijker om deze van lagere kwaliteit te maken dan als je een model met Blender maakt. Daar zit je vast aan de polygonen en de shaders die een grote impact op performance hebben. Om dit na te checken hebben we ook gebruik gemaakt van de ingebouwde [profiler](https://docs.unity3d.com/Manual/Profiler.html) die in Unity zelf zit.
 
 ## AI Friendly/Enemy
 
-Hierin hebben wij bekeken naar 2 verschillende mogelijkheden, GOAP en NavMeshAgent. In ons onderzoek hadden we eerst gekeken naar GOAP Goal Orientated Action Planning, GOAP houdt in dat de AI een goal heeft die, die wilt behalen als de AI zijn doel heeft behaald gaat hij kijken wat zijn volgende doel is. klinkt heel makkelijk zou je zeggen, in ons onderzoek kwamen we er achter hoe abstract en hoe moeilijk GOAP in elkaar zit. en ook wat de voordelen en nadelen er van zijn. De voordelen zijn dat je veel meer uit je AI kan halen en veel abstracter bepaalde functies en goals kan toepassen bij de AI waardoor de AI veel meer kan doen. In NavMeshAgent is een ingebouwde systeem in unity zelf. Dit systeem is juist heel fijn om mee te werken je kan simpel en snel een AI creeëren, waardoor je minder tijd kwijt bent aan het maken van AI, wat een groot voordeel is, een nadeel van NavMeshAgent is, is dat alles wat je wilt bereiken veel verder moet kijken en dat je soms wat harder moet coderen om je doel te bereiken met de AI. Alleen het is wel gemakkelijker om het toe te passen. We hebben uiteindelijk gekozen voor de NavMeshAgent puur omdat het gemakkelijker is daarnaast ook beter te begrijpen is en beter toe te passen is dan de GOAP, GOAP is erg lastig om te te passen het begrijpen van GOAP hoe het wordt uitgelegd, alleen het allemaal functioneel maken en het allemaal toe te passen is echt heel erg moeilijk, We hebben het nagelopen en het zou meer tijd van ons vergen dan we eigenlijk hebben. Daarom hebben we gekozen voor de NavMeshAgent die ook goed werkt bij ons in het project waardoor we toch verder zijn gekomen om een functioneel game te hebben met enemy en friendly AI. 
+Hierin hebben wij gekeken naar 2 verschillende mogelijkheden: GOAP (Goal Orientated Action Planning) en NavMeshAgent. 
+
+In ons onderzoek hadden we eerst gekeken naar GOAP. GOAP houdt in dat de AI een goal heeft die hij wilt behalen. Als de AI zijn doel heeft behaald gaat hij kijken wat zijn volgende doel is. In ons onderzoek kwamen we erachter hoe abstract en hoe moeilijk GOAP in elkaar zit en ook wat de voor- en nadelen ervan zijn. De voordelen zijn dat je veel meer uit je AI kan halen en veel abstracter bepaalde functies en goals kan toepassen. 
+
+NavMeshAgent is een ingebouwd systeem in Unity zelf. Dit systeem is juist heel fijn om mee te werken, je kan simpel en snel een AI creeëren, waardoor je minder tijd kwijt bent aan het maken van AI. Een nadeel van NavMeshAgent is dat er af en toe een paar dingen hardcoded moeten zijn om je doel te bereiken. 
+
+We hebben uiteindelijk gekozen voor de NavMeshAgent puur omdat het gemakkelijker is, beter te begrijpen is en beter toe te passen is dan de GOAP. GOAP was te lastig om toe te passen voor dit project. We hebben het nagelopen en het zou meer tijd van ons vergen dan we eigenlijk hebben. Daarom hebben we gekozen voor de NavMeshAgent waardoor we toch verder zijn gekomen om een functioneel spel te hebben met enemy en friendly AI. 
+
+# Loot
+Loot is opgesplitst in 2 delen: Muntjes en kisten.
+
+De muntjes vallen uit vijanden wanneer deze dood zijn en kunnen opgepakt worden door de speler. Elke vijand laat 3-5 muntjes vallen, deze krijgen een velocity direct omhoog en daarna worden ze in een cirkel om de vijand heen gezet. Hierdoor lijkt het alsof de enemy een zootje muntjes laat vallen.
+
+![image](https://github.com/KilianB95/Project_Linx/assets/43441605/01d52a87-29bb-4719-9a7e-675961560a98)
+
+Wanneer het spel gestart wordt spawnen er een aantal (in dit geval 5) kisten op een aantal van te voren gemaakte spawnplekken. Het spel kiest willekeurig één van deze spawnplekken en zet daarna een kist daar.
 
 # Rollen:
 
@@ -74,31 +91,64 @@ flowchart TD;
 
 # UI
 ## Emote Wheel:
-De speler gebruikt de emote wheel om emotes op te roepen, door op tab te drukken zodat er een wiel met emotes op het scherm komt en een emote kan kiezen zodat hij/zij met andere spelers kan communiceren.
+De speler gebruikt de emote wheel om emotes te gebruiken. Door op tab te drukken komt er een wiel met emotes op het scherm en door op een emote te klikken komt deze op het scherm te staan. Dit wordt gedaan door middel van een functie waar een animator en een sprite mee worden gegeven. De buttons krijgen deze functie toegevoegd in de Awake functie, met de bijbehorende sprite en animator. De sprites zijn opgeslagen in een array.
+
+Wanneer er op de knop geklikt wordt, dan wordt er een UnityEvent uitgevoerd. Deze UnityEvent is in de inspector gezet om de sprite boven de speler aan te zetten en dan te veranderen naar de gekozen emote.
+
+<details>
+
+<summary> Code snippets </summary>
 
 ![AccesEmoteWheel](https://github.com/KilianB95/Project_Linx/assets/70955143/86483265-f5c0-4410-96c3-5e71db5d89f8)
 
 ![EmoteBubble](https://github.com/KilianB95/Project_Linx/assets/70955143/a875b42f-20ca-46cd-acfe-3b191881d3dc)
 
+</details>
 
+## Upgradeshop:
+De speler kan in de upgradeshop attributen verbeteren met een de muntjes die hij/zij heeft opgepakt tijdens het spelen.
+De upgrades hebben allemaal een verschillende prijs, bijvoorbeeld een upgrade voor health kost 10 muntjes en een upgrade voor damage kost 3. Zodra een upgrade is gekocht word de nieuwe value van de attribuut opgeslagen in de playerdata. Op deze manier worden de veranderingen onthouden in de game waardoor er geen data verloren gaat als je de game afsluit.
 
-## Upgrade Shop:
-De speler kan in de upgrade shop attributen verbeteren door met een bepaald aantal coins die hij/zij heeft opgepakt tijdens het spelen.
-De upgrades hebben allemaal een eigen cost, bijvoorbeeld een upgrade voor health cost 10 coins en een upgrade voor damage cost 3, zodra een upgrade is gekocht word de nieuwe value van de attribuut opgeslagen in de playerdata op deze manier word de verandering onthouden in de game waardoor er geen data verloren gaat als je de game afsluit.
+<details>
 
+<summary> Code snippets </summary>
 ![UpgradeShop](https://github.com/KilianB95/Project_Linx/assets/70955143/1c1a5e6b-8fc3-4192-b126-2298488f6b96)
 
 ![UpgradeShop2](https://github.com/KilianB95/Project_Linx/assets/70955143/317b6dd6-6326-459c-9176-4add208234d5)
+</details>
 
 ## Side-Quest:
-De speler kan extra quests doen tijdens het spelen van de game extra rewards te krijgen (coins) om met de extrarewards weer dingen te kunnen kopen in de ingame shop, er zijn 3 type side-quests (kill, heal en collecting quests) de quest worden op start van de game random gekozen.
-in de SideQuestSystem worden alle value van welke type quests en of er al een 3 quests active zijn 
+De speler kan extra quests doen tijdens het spelen van het spel om extra XP te krijgen. Er zijn 3 type side quests: een quest om vijanden te doden, een quest om teamgenoten te genezen en een quest om loot te verzamelen). De quest word gestart aan het begin van het spel willekeurig gekozen.
+In het SideQuestSystem staan alle informatie van de quests, bijvoorbeeld welke tekst er bij welke quests horen.
 
+<details>
+<summary> Code snippets SideQuestSystem.cs </summary>
 ![SideQuestSystem](https://github.com/KilianB95/Project_Linx/assets/70955143/68d7a598-9d20-4f52-b3f5-0fa06ee60fbe)
+</details>
 
-in de ActiveQuest worden de quest gerandomiseerd en word er gekeken of er progress word gemaakt met de quests die active zijn
+In ActiveQuest wordt de quest willekeurig gekozen en wordt ook de voortgang van de quest bijgehouden. Wanneer een quest voltooid is, dan wordt er XP gegeven en een nieuwe quest gekozen.
 
-![ActiveQuest1](https://github.com/KilianB95/Project_Linx/assets/70955143/fbf80b49-0d43-434e-97b1-75431aa0d128)
-
+<details>
+<summary> Code snippets ActiveQuest.cs </summary>
+![image](https://github.com/KilianB95/Project_Linx/assets/43441605/b752bc03-0b3a-40d7-9e36-603956c5ca46)
 
 ![ActiveQuest2](https://github.com/KilianB95/Project_Linx/assets/70955143/882ca480-80bc-448d-954a-fa04c9c4f287)
+</details>
+
+## Inventory
+De speler's inventory is een simpele array van 4 inventoryvakken. In het eerste vak zit altijd al een voorwerp (het zwaard voor de tank, het pistool voor de gunner en het voorwerp om teamgenoten te genezen voor de healer) en voor de gunner/healer is het tweede vakje het zwaard.
+
+Wanneer er over een lootvoorwerp gelopen wordt, dan wordt deze in het eerstvolgende vrije inventoryvak gezet. In het geval van de tank, zijn het er 2, maar voor de rest van de rollen is het er 1. Deze voorwerpen worden er weer uitgehaald wanneer je de loot verkoopt op de boot.
+
+## Ping
+Door op het scrolwiel te drukken kan de speler een ping plaatsen, deze blijft op de camera van de speler gericht. Deze ping blijft boven alles en blijft voor een bepaalde tijd (in dit geval 3 seconden) voordat deze weer weggaat.
+
+## HUD
+De HUD bestaat uit een crosshair waar de speler mee kan richten, een XP bar, een muntenteller en (als je de Gunner rol hebt) een reload bar onder je crosshair. Wanneer er geschoten wordt gaat deze bar langzaam van links naar rechts en gaat over van rood naar groen. Dit wordt gedaan door middel van [Color.Lerp](https://docs.unity3d.com/ScriptReference/Color.Lerp.html) met als `t` parameter de tijd totdat het volgende schot kan worden geschoten gedeeld door de fire rate.
+
+<details>
+<summary> Code snippet </summary>
+![image](https://github.com/KilianB95/Project_Linx/assets/43441605/84dd2e90-b8d8-4a35-817c-e2ee89d0f247)
+</details>
+
+Bij de Healer rol verplaatst de crosshair zich naar een doelwit dat het dichtst bij het midden van het scherm staat (zie Healer rol voor functionaliteit).
