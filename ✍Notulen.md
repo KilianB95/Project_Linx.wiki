@@ -1,12 +1,42 @@
-# Sprint Refinement
-Staat in het TrelloBord
+# Sprint refinement/retrospective:
+Wij hebben met het hele team samen gezeten na elke sprint review om het te bespreken. We hebben eerst besproken wat goed en wat slecht ging (retrospective), daarna hebben wij de feedback van de sprintreview besproken. Hierna hebben wij ook naar de Trello gekeken om te kijken wat er nog allemaal veranderd moest worden (refinement).
 
+In deze eerste twee sprints ging deze feedback grotendeels over de core van het spel en het concept wat inkrimpen. Onder het kopje "Sprint review/retrospective" staat dit ook nog uitgeschreven.
+
+<details>
+
+<summary> Sprint 1 refinement/retrospective </summary>
+Rechtsboven: Feedback van de sprintreview
+
+Linksboven: De retrospective (wat ging goed, wat ging slecht)
+
+Onderste helft: Sprint refinement, hierin is besproken wat we gaan doen in de volgende sprint. In dit geval is de core veel besproken en wat we er echt in wilden hebben.
+
+
+![Sprint 1](https://github.com/KilianB95/Project_Linx/assets/43441605/78106cd6-7eff-4dea-ad05-8d86ca541122)
+
+</details>
+
+
+<details>
+
+<summary> Sprint 2 refinement/retrospective </summary>
+Rechtsboven: Feedback van de sprintreview
+
+Linksboven: De retrospective (wat ging goed, wat ging slecht)
+
+Onderste helft: Sprint refinement, hierin is besproken wat we gaan doen in de volgende sprint. In dit geval is de core weer veel besproken, welke assets we erin wilden hebben, welke dingen er écht in moesten, wat we eventueel in sprints na sprint 3 wilden hebben (specifiek gevraagd door de klant).
+
+![Sprint2-min-min(1)](https://github.com/KilianB95/Project_Linx/assets/43441605/90005886-80fe-43e1-87b9-4ab1ebf31482)
+
+
+</details>
 
 # Sprint Planning
-Staat in het TrelloBord
+[Trello bord](https://trello.com/b/7zDhvcrB/examen-2024)
 
 
-# Retrospective
+# Sprint review/retrospective
 ## Sprint 1:
 
 ## Sprint 2:
