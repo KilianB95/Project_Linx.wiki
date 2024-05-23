@@ -26,13 +26,19 @@ Er is een onzichtbaar gameobject in de scene gezet en daar staat een script. Daa
 En wanneer de game aangezet word, worden deze gameobjecten ingeladen in de game, dan staan ze nog op non-actief, totdat ze worden aangeroepen om ingespawned te worden. Bijvoorbeeld als je een muntje hebt de muntjes worden pas zichtbaar op het moment dat de enemy is uitgeschakeld en wanneer je ze oppakt heb je ze in bezit. Dan krijgt de speler een value met hoeveel muntjes die heeft en de muntjes die dus zichtbaar waren worden weer van actief op non-actief gezet. Zodat ze herbruikbaar zijn voor als er weer een enemy of meerdere enemies worden uitgeschakeld.
 
 <details>
+
 <summary> Code snippet ObjectPooling </summary>
+
 ![image](https://github.com/KilianB95/Project_Linx/assets/70953273/2eec49ce-1c2a-43e5-958c-33d35367e3e9)
+
 </details>
 
 <details>
+
 <summary> ObjectPooling script in de inspector </summary>
+
 ![image](https://github.com/KilianB95/Project_Linx/assets/70953273/bb6af518-e697-4ba5-9175-41e6fd4ee28d)
+
 </details>
 
 ## Water Shader
@@ -125,6 +131,7 @@ De upgrades hebben allemaal een verschillende prijs, bijvoorbeeld een upgrade vo
 <details>
 
 <summary> Code snippets </summary>
+
 ![UpgradeShop](https://github.com/KilianB95/Project_Linx/assets/70955143/1c1a5e6b-8fc3-4192-b126-2298488f6b96)
 
 ![UpgradeShop2](https://github.com/KilianB95/Project_Linx/assets/70955143/317b6dd6-6326-459c-9176-4add208234d5)
@@ -135,17 +142,23 @@ De speler kan extra quests doen tijdens het spelen van het spel om extra XP te k
 In het SideQuestSystem staan alle informatie van de quests, bijvoorbeeld welke tekst er bij welke quests horen.
 
 <details>
+
 <summary> Code snippets SideQuestSystem.cs </summary>
+
 ![SideQuestSystem](https://github.com/KilianB95/Project_Linx/assets/70955143/68d7a598-9d20-4f52-b3f5-0fa06ee60fbe)
+
 </details>
 
 In ActiveQuest wordt de quest willekeurig gekozen en wordt ook de voortgang van de quest bijgehouden. Wanneer een quest voltooid is, dan wordt er XP gegeven en een nieuwe quest gekozen.
 
 <details>
+
 <summary> Code snippets ActiveQuest.cs </summary>
+
 ![image](https://github.com/KilianB95/Project_Linx/assets/43441605/b752bc03-0b3a-40d7-9e36-603956c5ca46)
 
 ![ActiveQuest2](https://github.com/KilianB95/Project_Linx/assets/70955143/882ca480-80bc-448d-954a-fa04c9c4f287)
+
 </details>
 
 ## Inventory
@@ -160,8 +173,11 @@ Door op het scrolwiel te drukken kan de speler een ping plaatsen, deze blijft op
 De HUD bestaat uit een crosshair waar de speler mee kan richten, een XP bar, een muntenteller en (als je de Gunner rol hebt) een reload bar onder je crosshair. Wanneer er geschoten wordt gaat deze bar langzaam van links naar rechts en gaat over van rood naar groen. Dit wordt gedaan door middel van [Color.Lerp](https://docs.unity3d.com/ScriptReference/Color.Lerp.html) met als `t` parameter de tijd totdat het volgende schot kan worden geschoten gedeeld door de fire rate.
 
 <details>
+
 <summary> Code snippet </summary>
+
 ![image](https://github.com/KilianB95/Project_Linx/assets/43441605/84dd2e90-b8d8-4a35-817c-e2ee89d0f247)
+
 </details>
 
 Bij de Healer rol verplaatst de crosshair zich naar een doelwit dat het dichtst bij het midden van het scherm staat (zie Healer rol voor functionaliteit).
