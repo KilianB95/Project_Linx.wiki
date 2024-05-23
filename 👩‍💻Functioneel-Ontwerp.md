@@ -1,6 +1,3 @@
-# TODO:
-* Sidequests
-
 # Functioneel ontwerp
 ### Kiel halen
 
@@ -38,12 +35,14 @@ Het spel heeft de volgende systeemeisen:
    De vechter is de enige die op afstand kan vechten met de vijanden door middel van een pistool. Het pistool schiet met de linkermuisknop.
 
    ### SideQuest
-   De SideQuests worden na het starten van de game aangemaakt.
-   De speller/spelers kunnen deze quest doen om extra rewards te krijgen.
-   Als de spelers een quest gevoltooid heft krijgens ze experience points.
-   Er zijn 3 sorten quest 1. kill quests voor deze quest moet een bepaald aantal enemies verslaan, 
-   2. heal quest is specefiek voor de healer class       voor deze quest moet je je team genoten healen voor een bepaalde hoeveelheid, 
-   3. collect quest voor deze quest moet je coins verzamelen die de enemies laten vallen als je ze verslaad.
+   De SideQuests worden na het starten van de game aangemaakt. De speler(s) kunnen deze quest doen om extra beloningen te krijgen in de vorm van 15 XP per voltooide quest.
+   Er zijn 3 sorten quest: 
+   1. Kill quest: voor deze quest moet een bepaald aantal enemies verslagen worden.
+   2. Heal quest: Deze quest is alleen voor de healer rol. Voor deze quest moet je je teamgenoten healen voor een bepaalde hoeveelheid.
+   3. Collect quest: voor deze quest moet je munten verzamelen die de enemies laten vallen als ze verslagen zijn.
+
+## Save file
+   Om de voortgang van de speler op te slaan is er een save file feature. In deze save file staan een aantal waardes, zoals de upgrades van de speler, het level van de speler, hoeveel muntjes de speler heeft, hoeveel XP de speler heeft. Wanneer het spel opgestart wordt worden deze waardes uit het bestand gepakt.
 
 ## Locaties
    ### Dorp
@@ -55,9 +54,11 @@ Het spel heeft de volgende systeemeisen:
 
    ### Upgradeshop
    Dit is een kleine winkel bij de haven op het eiland waar spelers upgrades kunnen kopen. Door op het platform te staan en dan op "E" te drukken opent het upgrademenu. Er kan dan op de knoppen gedrukt worden om upgrades voor een bepaald attribuut te kopen.
-
-## Save file
-   Om de voortgang van de speler op te slaan is er een save file feature. In deze save file staan een aantal waardes, zoals de upgrades van de speler, het level van de speler, hoeveel muntjes de speler heeft, hoeveel XP de speler heeft. Wanneer het spel opgestart wordt worden deze waardes uit het bestand gepakt.
+   Elke upgrade heeft een andere prijs:
+   1. Extra damage kost 10 muntjes per level.
+   2. Aanvalsnelheidupgrade (geldt niet voor het zwaard) kost 7 muntjes per level.
+   3. Extra loopsnelheid kost 5 muntjes per level.
+   4. Extra health kost 4 muntjes per level.
 
 ## Communicatie
    ### Emotes
