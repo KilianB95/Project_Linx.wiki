@@ -22,6 +22,19 @@ Er zijn twee manieren onderzocht voor het spawnen van objecten: instantiëren en
 
 Om de performance redenen hebben wij gekozen voor Object Pooling. Object Pooling wordt door veel verschillende dingen gebruikt, zoals vijanden, munten, kogels, etc.
 
+Er is een onzichtbaar gameobject in de scene gezet en daar staat een script. Daar zet je de prefabs in en het aantal dat ingespawned moet worden.
+En wanneer de game aangezet word, worden deze gameobjecten ingeladen in de game, dan staan ze nog op non-actief, totdat ze worden aangeroepen om ingespawned te worden. Bijvoorbeeld als je een muntje hebt de muntjes worden pas zichtbaar op het moment dat de enemy is uitgeschakeld en wanneer je ze oppakt heb je ze in bezit. Dan krijgt de speler een value met hoeveel muntjes die heeft en de muntjes die dus zichtbaar waren worden weer van actief op non-actief gezet. Zodat ze herbruikbaar zijn voor als er weer een enemy of meerdere enemies worden uitgeschakeld.
+
+<details>
+<summary> Code snippet ObjectPooling </summary>
+![image](https://github.com/KilianB95/Project_Linx/assets/70953273/2eec49ce-1c2a-43e5-958c-33d35367e3e9)
+</details>
+
+<details>
+<summary> ObjectPooling script in de inspector </summary>
+![image](https://github.com/KilianB95/Project_Linx/assets/70953273/bb6af518-e697-4ba5-9175-41e6fd4ee28d)
+</details>
+
 ## Water Shader
 
 Met de water shader hebben we twee manieren onderzocht. Via Blender een water shader te maken en die dan te implementeren in Unity of gebruik maken van graphics programming. We hebben gekozen voor graphics programming, omdat dit beter is voor de performance van het spel. Het was makkelijker om deze van lagere kwaliteit te maken dan als je een model met Blender maakt. Daar zit je vast aan de polygonen en de shaders die een grote impact op performance hebben. Om dit na te checken hebben we ook gebruik gemaakt van de ingebouwde [profiler](https://docs.unity3d.com/Manual/Profiler.html) die in Unity zelf zit.
