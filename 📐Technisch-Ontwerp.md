@@ -43,7 +43,23 @@ En wanneer de game aangezet word, worden deze gameobjecten ingeladen in de game,
 
 ## Water Shader
 
-Met de water shader hebben we twee manieren onderzocht. Via Blender een water shader te maken en die dan te implementeren in Unity of gebruik maken van graphics programming. We hebben gekozen voor graphics programming, omdat dit beter is voor de performance van het spel. Het was makkelijker om deze van lagere kwaliteit te maken dan als je een model met Blender maakt. Daar zit je vast aan de polygonen en de shaders die een grote impact op performance hebben. Om dit na te checken hebben we ook gebruik gemaakt van de ingebouwde [profiler](https://docs.unity3d.com/Manual/Profiler.html) die in Unity zelf zit.
+Met de water shader hebben we twee manieren onderzocht. Via Blender een water shader te maken en die dan te implementeren in Unity of gebruik maken van graphics programming. We hebben gekozen voor graphics programming, omdat dit beter is voor de performance van het spel. Het was makkelijker om deze van lagere kwaliteit te maken dan als je een model met Blender maakt. Daar zit je vast aan de polygonen en de shaders die een grote impact op performance hebben. De shader werkt best simpel je hebt 3 punten een punt a , b en een c, die 3 punten worden via code lijnen naar elkaar toegetrokken wat een driehoek maakt waardoor je op 1 vierkant 3 driehoeken hebt zitten die krijgen noise effect dat noise effect wordt via value's naar beneden gehaald. Waardoor je een een golvend effect krijgt en dat wordt uitgebreid op de lengte en breedte waardoor het effect smoother wordt. De shader wordt daarnaast ook pas aangeroepen als de game start, dan staat het water shader er gelijk in, hieronder zal ik ook laten zien met code snippets hoe het in elkaar zit qua code.
+
+<details>
+
+<summary> Code snippet water shader generator </summary>
+
+![image](https://github.com/KilianB95/Project_Linx/assets/70953273/ef585399-7916-4720-b0a2-24a7acfc27e9)
+
+</details>
+
+<details>
+
+<summary> code snippet van het noise effect </summary>
+
+![image](https://github.com/KilianB95/Project_Linx/assets/70953273/2a73807d-2d03-40f2-8561-bcda36448758)
+
+</details>
 
 ## AI Friendly/Enemy
 
