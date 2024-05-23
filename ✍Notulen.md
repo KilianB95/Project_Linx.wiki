@@ -570,12 +570,195 @@ stand-up
 
 
 stand-down
-* jori:
-* rick:
-* kilian: 
+* jori: Rollen geimplementeerd
+* rick:vSide Quest deels afgemaakt
+* kilian: Documentaties aangepast en verbeterd
 
-* anas: 
-* nils:
-* marcellus: 
-* lisa: 
+* anas: Animaties
+* nils: Gras sprites en shop model geimplementeerd
+* marcellus: kist model verder gemaakt
+* lisa: victoryscreen en side quests afgemaakt
+
+
+07-05-2024
+stand-up
+jori: (?)
+rick: Ziek
+kilian: Ziek
+
+anas: Ziek
+nils: 
+marcellus: Vfx maken
+lisa: Ziek
+
+
+stand-down
+jori:
+rick:
+kilian: 
+
+anas: Ziek
+nils:
+marcellus: 
+lisa: 
+
+13-05-2024
+
+stand-up
+jori: 
+rick: funcionaliteit side quests
+kilian: 
+
+anas: Vuur shader verder gemaakt 
+nils: assets voor character maken 
+marcellus: models verbeteren
+lisa: beschikbaar voor de devs (mogelijk sounds effects)
+
+
+stand-down
+jori:
+rick:
+kilian: 
+
+anas: Vuur shader losgelaten en verder gegaan met props
+nils: gras vernieuwd, gras texture gemaakt, schetsen gemaakt voor nieuwe props, begin 3d modelen
+marcellus: models aangepast
+lisa: 
+
+
+
+14-05-2024
+stand-up
+jori: ziek
+rick: side quest
+kilian: prototype 
+
+anas: Animaties van players / npc’s fixen
+nils: haak en piraten hoed assets
+marcellus: ziek
+lisa: sound effect zoeken en inleveren
+
+stand-down
+jori:
+rick: verder werken sidequest
+kilian: 
+
+anas: Animaties gefixt (?) piratenhoed bezig geweest
+nils: haak asset gemaakt, houten been asset
+marcellus: ziek
+lisa: muziek gezocht, en heeft de voting klaarstaan
+
+
+
+16-05-2024
+stand-up
+jori: prototype en usertest
+rick: prototype en usertest
+kilian: prototype en usertest
+
+anas: assets
+nils: assets
+marcellus: assets 
+lisa: battle sounds/music
+
+stand-down
+jori:prototype gemaakt - gedaan usertest formulier binnen
+rick: prototype gemaakt - gedaan usertest formulier binnen
+kilian: prototype gemaakt - gedaan usertest formulier binnen
+
+anas: assets
+nils: assets 
+marcellus: assets
+lisa: voting gekeken.
+
+17-05-2024
+stand-up
+jori: documentatie
+rick: documentatie usertest doornemen
+kilian: animaties fixen - usertest - documentatie
+
+anas: later
+nils: oproepbaar
+marcellus: oproepbaar
+lisa: battle music en sound effects inleveren 
+
+
+stand-down
+jori: gewerkt aan de documentatie
+rick: met killian samen de resultaten doorgenomen en gewerkt aan de documentatie
+kilian: geprobeerd de animaties te laten werken is niet gelukt, samen met rick overlegt over de resultaten van de usertest en gewerkt aan de documentatie
+
+anas: 
+nils:
+marcellus: 
+lisa: sound effects ingeleverd.
+
+21-05-2024
+stand-up
+jori : Feedback usertest invoegen
+rick: documentatie
+kilian: Feedback usertest invoegen 
+
+anas: 
+nils: documentatie
+marcellus: 
+lisa: ziek 
+
+stand-down
+jori :Feedback usertest invoegen
+rick: documentatie
+kilian: Feedback usertest invoegen
+
+anas: 
+nils: documentatie
+marcellus: 
+lisa: visualsheets documentatie devs gemaakt.
+
+23-05-2024
+stand-up
+jori: documentatie
+rick: documentatie
+kilian: documentatie
+
+anas: 
+nils: documentatie
+marcellus: 
+lisa:  documentatie en sprint presentatie
+
+stand-down
+jori:
+rick:
+kilian: 
+
+anas: 
+nils: documentatie
+marcellus: 
+lisa: 
+
+24-05-2024
+stand-up
+jori:  sprint presentatie
+rick:  sprint presentatie
+kilian:  sprint presentatie
+
+anas:  sprint presentatie
+nils:  sprint presentatie
+marcellus:  sprint presentatie
+lisa: sprint presentatie
+
+
+stand-down
+jori:
+rick:
+kilian: 
+
+anas: 
+nils:
+marcellus: 
+lisa: 
+
+
+
+
+
 
