@@ -71,6 +71,25 @@ NavMeshAgent is een ingebouwd systeem in Unity zelf. Dit systeem is juist heel f
 
 We hebben uiteindelijk gekozen voor de NavMeshAgent puur omdat het gemakkelijker is, beter te begrijpen is en beter toe te passen is dan de GOAP. GOAP was te lastig om toe te passen voor dit project. We hebben het nagelopen en het zou meer tijd van ons vergen dan we eigenlijk hebben. Daarom hebben we gekozen voor de NavMeshAgent waardoor we toch verder zijn gekomen om een functioneel spel te hebben met enemy en friendly AI. 
 
+Hoe werkt de NavMeshAgent, dit is een ingebouwde package in Unity zelf. Als je er gebruik van maakt moet er een NavMeshAgent op het terrein staan van waar de enemies, friendlies en de speler opstaan, daarmee kan je de vloer mee baken waardoor je area's krijgt waar er op gelopen kan worden, dat heeft te maken met de steilheid van bijvoorbeeld een heuvel, berg of als er objecten in staan zoals huizen, stenen, bomen etc... de enemies en friendlies krijgen ook een NavMeshAgent alleen die heeft een net andere betekenis, deze is er om te begrijpen waar en hoe ze kunnen lopen. zelf via code ga je er dieper op in en maak je het uitgebreider waardoor de ai completer gemaakt wordt en de functionaliteiten in toegepast worden. Daarnaast komt er ook bij kijken de NavMeshAgent obstacle, deze staan op de stenen, bomen , huizen etc... dit geeft aan voor de ai dat dit een obstacle is wat in de weg staat en niet door heen gelopen kan worden en dat er een pad om heen gemaakt moet worden. De ai maakt ook willekeurig zijn eigen pad wat toegepast is door middel van code.
+Hieronder laat ik een paar code snippets zien hoe de ai werkt en hoe hun functionaliteiten ervan zijn.
+
+<details>
+
+<summary> Enemy ai code snippet </summary>
+
+![image](https://github.com/KilianB95/Project_Linx/assets/70953273/ee1c0585-5974-4ccb-a09c-c4d1d0f0a199)
+
+</details>
+
+<details>
+
+<summary> Friendly ai code snippet </summary>
+
+![image](https://github.com/KilianB95/Project_Linx/assets/70953273/26ffd21e-6178-466f-8d7b-f537c4b5cd6a)
+
+</details>
+
 # Loot
 Loot is opgesplitst in 2 delen: Muntjes en kisten.
 
