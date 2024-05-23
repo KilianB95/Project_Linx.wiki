@@ -1,19 +1,16 @@
-# TODO: 
-* User interface:
-* * Speler header
-* * Upgradeshop
+# TODO:
 * Sidequests
 
 # Functioneel ontwerp
 ### Kiel halen
 
 ## Algemene beschrijving:
-   Pirate Style game waarin de speler verschillende rollen kan kiezen. Deze rollen hebben allemaal hun eigen doel.
-   Als speler is het doel om dorpen te plunderen en hun waardevolle schatten te stelen. Wanneer je klaar bent met het raiden en looten moet je de loot terugbrengen naar je schip waar je er dukaten voor krijgt en daarvan nieuwe upgrades kan kopen voor je speler.
+   Piratenspel waarin de speler verschillende rollen kan kiezen. Deze rollen hebben allemaal hun eigen unieke voor- en nadelen.
+   Als speler is het doel om dorpen te plunderen en hun waardevolle schatten te stelen. Wanneer je klaar bent met het plunderen en looten moet je de loot terugbrengen naar je schip waar je er dukaten voor krijgt en daarvan nieuwe upgrades kan kopen voor je speler.
 
 ## Systeemeisen:
 
-Onze game heeft de volgende systeemeisen:
+Het spel heeft de volgende systeemeisen:
 
 * Windows 10 of hoger
 * Schermresolutie van 1920x1080.
@@ -21,7 +18,7 @@ Onze game heeft de volgende systeemeisen:
 ## Features:
    ### Rollen
    In het spel zijn 3 rollen waaruit de speler kan kiezen.
-   De reden achter 3 rollen is dat de spelers samen moeten werken, om hun uiteindelijke doel te kunnen bereiken.
+   De reden achter 3 rollen is dat de spelers samen moeten werken om hun uiteindelijke doel te kunnen bereiken.
    Door deze rollen bepaalde voor- en nadelen te geven worden de spelers geforceert om met elkaar samen te werken, anders kan je het doel nauwelijks behalen. De rollen zijn als volgt:
    
    1. Tank
@@ -29,38 +26,42 @@ Onze game heeft de volgende systeemeisen:
    3. Gunner
    
    ### Algemeen voor alle rollen
-   Elke rol heeft een zwaard waarmee zij kunnen aanvallen en een extra voorwerp dat alleen die rol gebruik van maakt (denk bijvoorbeeld aan het genezen van teamgenoten of het geweer van de gunner).
+   Elke rol heeft een zwaard waarmee zij kunnen aanvallen met de linkermuisknop en een extra voorwerp dat alleen die rol (behalve de Tank) gebruik van maakt (denk bijvoorbeeld aan het genezen van teamgenoten of het geweer van de gunner). Elke rol heeft ook minstens 1 inventarisvakje en de Tank heeft er twee.
 
    ### Tank
-   Heeft meer plek in zijn inventaris en neemt minder schade van vijanden.
+   Heeft meer plek (2 plekken ipv 1) in zijn inventaris en neemt minder schade van vijanden.
 
    ### Healer
-   Kan andere spelers geezen door middel van eten op ze te gooien. Wanneer een speler dood gaat, kan de genezer ze opnieuw tot leven brengen.
+   Kan andere spelers genezen door middel van eten op ze te gooien met de linkermuisknop. Deze genezing richt automatisch op teamgenoten wanneer ze dicht genoeg bij de speler staan en wanneer ze dicht genoeg op de crosshair staan.
 
    ### Vechter
-   De vechter is de enige die op afstand kan vechten met de vijanden door middel van een pistool.
+   De vechter is de enige die op afstand kan vechten met de vijanden door middel van een pistool. Het pistool schiet met de linkermuisknop.
 
 ## Locaties
    ### Dorp
-   Het dorp is de plaats die wordt geraid en waar de spelers kunnen looten.
-   In de village zijn er meerdere vijanden die de spelers proberen tegen te houden dat ze hun doel niet kunnen behalen.
+   Het dorp is de plaats die wordt geplunderd en waar de spelers loot kunnen verzamelen.
+   In het dorp zijn er meerdere vijanden die de spelers proberen tegen te houden dat ze hun doel niet kunnen behalen. Deze vijanden schieten op de speler wanneer die dichtbij genoeg is.
 
    ### Boot
-   Dit is de locatie waar de spelers in spawnen en hun rol kunnen kiezen. Deze ligt bij een haven.
+   Dit is de locatie waar de spelers inspawnen, waar ze respawnen en waar ze hun rol kunnen kiezen. Deze ligt bij een haven.
+
+   ### Upgradeshop
+   Dit is een kleine winkel bij de haven op het eiland waar spelers upgrades kunnen kopen. Door op het platform te staan en dan op "E" te drukken opent het upgrademenu. Er kan dan op de knoppen gedrukt worden om upgrades voor een bepaald attribuut te kopen.
+
+## Save file
+   Om de voortgang van de speler op te slaan is er een save file feature. In deze save file staan een aantal waardes, zoals de upgrades van de speler, het level van de speler, hoeveel muntjes de speler heeft, hoeveel XP de speler heeft. Wanneer het spel opgestart wordt worden deze waardes uit het bestand gepakt.
 
 ## Communicatie
    ### Emotes
-   Emotes zijn een universeel communicatiemiddel om met spelers over de hele wereld te kunnen communiceren zonder gebruik te maken van spraak, tekst, of ander taalgebruik.
+   Emotes zijn een universeel communicatiemiddel om met spelers over de hele wereld te kunnen communiceren zonder gebruik te maken van spraak, tekst, of ander taalgebruik. Deze emotes kunnen geselecteerd worden op een emotewiel.
    Een paar voorbeelden voor emotes die voorkomen zijn een boze emote, een help emote en een RIP emote.
    Emotes worden boven spelers weergegeven.
    
    ### Ping
-   Via een ping kunnen spelers gemakkelijk een locatie aanwijzen waar iets nodig is. Bijvoorbeeld als een speler veel vijanden ziet of loot, dan kan de speler makkelijk een indicator neerzetten.
+   Via een ping kunnen spelers gemakkelijk een locatie aanwijzen waar iets nodig is. Bijvoorbeeld als een speler veel vijanden ziet of loot, dan kan de speler makkelijk een indicator neerzetten. Een ping kan worden geplaatst door het scrolwiel in te drukken en wordt dan geplaatst bij de crosshair.
 
-## Currency
-   ### Dukaten
-   Dit is een middel om je upgrades te kopen. Er vallen muntjes op de grond wanneer een vijand doodgaat en je krijgt muntjes als je kisten inleverd.
-   Doormiddel van deze muntjes kan je upgrades kopen.
+## Dukaten
+   Dit is het middel om upgrades te kopen. Er vallen muntjes op de grond wanneer een vijand doodgaat en je krijgt muntjes als je kisten inleverd.
 
 ## Bots
    ### Vriendelijke AI
@@ -70,18 +71,29 @@ Onze game heeft de volgende systeemeisen:
    Deze Bots zijn de vijanden die de spelers/vriendlijke AI aanvallen en zijn het grootste obstakel in het spel.
 
 ## Besturing:
-De speler loopt met de WASD-knoppen en richt de camera met de muis. Het spel is third-person, wat betekent dat de camera achter de speler staat. De camera kan niet los van de speler draaien, maar de speler kijkt altijd waar de camera naar richt.
+De speler loopt met WASD en richt de camera met de muis. Het spel is third-person, wat betekent dat de camera achter de speler staat. De camera kan niet los van de speler draaien, maar de speler kijkt altijd waar de camera naar richt.
 
-De speler kan schieten met de linkermuisknop en het emote wheel kan opengemaakt worden met Tab. Emotes kunnen worden geselecteerd door erop te klikken wanneer het emote wheel open staat. Met het scrollwiel kan je door de inventarisvakken heen gaan.
+* De speler kan schieten en met het zwaard slaan door op de linkermuisknop te drukken.
+* Het emotewiel kan opengemaakt worden door Tab ingedrukt te houden. Wanneer Tab losgelaten wordt, wordt het emotewiel gesloten.
+* Het rollenbord en de upgradeshop kunnen opengemaakt worden met E wanneer de speler op een bepaald platform staat.
+* Er kan door de inventoryvakken worden heen gegaan door te scrollen.
+* Door op het scrolwiel te klikken kan er gepingt worden.
 
 ## User Interface:
 
 ### HUD
 Op de HUD staan een aantal dingen:
-1. Een muntenteller
-2. Een crosshair om te richten
-3. Een XP-balk
-4. Een balk die aangeeft wanneer je weer kan schieten
-5. Sidequests 
+1. Een muntenteller die optelt wanneer er munten worden opgepakt.
+2. Een crosshair om mee te richten.
+3. Een XP-balk dat aangeeft hoeveel dicht bij je bent bij het volgende level.
+4. Een balk die aangeeft wanneer je weer kan schieten, deze balk gaat van links naar rechts en veranderd langzaam van rood naar groen. Wanneer de balk verdwijnt kan er weer geschoten worden.
+5. Een vakje met alle actieve sidequests.
+
+### Player header
+Boven de speler staan een aantal dingen:
+1. De healthbar die omhoog of omlaag gaat wanneer de health van de speler wordt aangepast.
+2. Wanneer een emote geselecteerd is, dan komt deze boven de healthbar te staan.
+3. De naam van de speler.
+4. Het icoontje van de huidige rol.
 
 ## In Game Art Style:
