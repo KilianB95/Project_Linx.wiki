@@ -610,7 +610,7 @@ stand-down
 * lisa: victoryscreen en side quests afgemaakt
 
 
-##07-05-2024
+## 07-05-2024
 stand-up
 jori: (?)
 rick: Ziek
@@ -632,7 +632,7 @@ nils:
 marcellus: 
 lisa: 
 
-##13-05-2024
+## 13-05-2024
 
 stand-up
 jori: 
@@ -657,7 +657,7 @@ lisa:
 
 
 
-##14-05-2024
+## 14-05-2024
 stand-up
 jori: ziek
 rick: side quest
@@ -680,7 +680,7 @@ lisa: muziek gezocht, en heeft de voting klaarstaan
 
 
 
-##16-05-2024
+## 16-05-2024
 stand-up
 jori: prototype en usertest
 rick: prototype en usertest
@@ -701,7 +701,7 @@ nils: assets
 marcellus: assets
 lisa: voting gekeken.
 
-17-05-2024
+## 17-05-2024
 stand-up
 jori: documentatie
 rick: documentatie usertest doornemen
@@ -723,7 +723,7 @@ nils:
 marcellus: 
 lisa: sound effects ingeleverd.
 
-##21-05-2024
+## 21-05-2024
 stand-up
 jori : Feedback usertest invoegen
 rick: documentatie
@@ -744,7 +744,7 @@ nils: documentatie
 marcellus: 
 lisa: visualsheets documentatie devs gemaakt.
 
-##23-05-2024
+## 23-05-2024
 stand-up
 jori: documentatie
 rick: documentatie
@@ -765,7 +765,7 @@ nils: documentatie
 marcellus: 
 lisa: 
 
-##24-05-2024
+## 24-05-2024
 stand-up
 jori:  sprint presentatie
 rick:  sprint presentatie
