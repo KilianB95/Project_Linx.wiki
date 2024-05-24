@@ -37,12 +37,6 @@ Onderste helft: Sprint refinement, hierin is besproken wat we gaan doen in de vo
 
 
 # Sprint review/retrospective
-## Sprint 1:
-
-## Sprint 2:
-
-## Sprint 3:
-
 
 ## Sprint 1:
    ### Feedback: 
@@ -79,7 +73,63 @@ Onderste helft: Sprint refinement, hierin is besproken wat we gaan doen in de vo
     * Rollen focus/ wat aan elkaar hebt
     * Victory screen
 
+## Sprint 2:
+ ### Feedback: 
+    * Nog steeds heel veel
+    * Geen sterke core loop (voelt nog geen sterke content lock, er moeten nog dingen worden gemaakt)
+    * Als klant word hij bezorgd dat de scope te groot is, essentiele dingen ontbreken
+    * Wat kunnen we nog schrappen?
+    * Door middel van level kun je laten zien dat je veel speelt
+    * Communicatie door middel van emotes/ping, is het echt mogelijk?
+    * Multiplayer moest wel
 
+ ### Positieve Retro: 
+    * veel werk aangeleverd
+    * Ai beter
+    * Duidelijke style
+
+ ### Negatieve Retro:
+    * Core moet beter
+    * Usertests
+    * Meer implementeren
+
+ ### Core:
+    * Kisten bruikbaar
+    * Rollen in de game
+    * Side quests
+    * Upgrade shop
+    * Reward screen
+    * Emote groter & camera die stil staat
+
+## Sprint 3:
+ ### Feedback:
+    * Prototype volgende keer bij de hand
+    * Concept is wel sterk
+    * Scope was veel te groot
+    * Het vechten is niet heel tof (weinig feedback)
+    * Het concept komt niet goed samen, meer een verzameling features
+    * Coop gameplay/always live is niet geleverd
+    * Bewegende emotes zijn wel leuk, maar geen reden om ze te gebruiken
+    * Persistence is aanwezig, instant gaming ook
+    * Second-to-second gameplay moet verbeteren
+    * Minute-to-minute gameplay daarna bekijken
+
+### Positieve retro:
+   * Documentatie
+   * Goede presentatie materiaal
+   * Usertests gepland en uitgevoerd
+   * Geïmplementeerde features en art
+   * Werk verdeling was goed overlegd en gedaan
+
+### Negatieve retro:
+   * We hadden beter moeten kijken naar minute to minute gameplay
+   * Scope was te groot
+   * Communicatie moest beter in sprint 3
+
+### Core:
+   * Animaties + extra 3D modellen implementeren
+   * Combat & movement verbeteren
+   * Persitence beter maken
 
 # Daily Notulen
 
