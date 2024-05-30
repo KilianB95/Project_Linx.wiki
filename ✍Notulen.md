@@ -1,3 +1,48 @@
+# Gamereflectie goedepunten:
+* 1.) Art style past goed bij elkaar, niets waarvan je zou denken "dat hoort er niet in".
+* 2.) Er zijn een aantal features die precies uitgewerkt zijn zoals we in gedachten hadden. Voorbeelden zijn de emotes, Rollenbord en inventory systeem.
+* 3.) We hebben in een korte tijd veel features kunnen verwerken, een voorbeeld daarvan is de eerste sprint waarmee we all een basis hadden neergezet voor de ai friendlies + enemies, playermovement.
+* 4.) Er zitten friendly & enemies AI in het spel waardoor het spel speelbaar is als er geen andere spelers in het spel aanwezig zijn.
+* 5.) Er is duidelijk een voortgang in het spel, doordat de upgradeshop je steeds sterker maakt.
+* 6.) Doordat we gebruik maken van een emote wheel + ping kunnen we via universal language communiceren met andere spelers.
+
+# Gamereflectie verbeterpunten:
+* 1.) Het zwaard raakt alleen vijanden als je een bepaalde kant op kijkt.
+* 2.) Doordat de crosshair niet in het midden staat, lijkt het alsof je soms mist als je de enemie wilt schieten.
+* 3.) Wanneer de speler een upgrade koopt, is er geen feedback. Bijvoorbeeld er staat geen 3/10 van de upgrades gekocht. 
+* 4.) De friendly AI loopt constant tegen de speler aan als ze die willen volgen
+* 5.) De enemy AI loopt constant tegen elkaar aan en ziet de speler pas laat. De vijanden hebben ook geen indicator als ze de speler zien.
+* 6.) Er is geen visuele hint waar de reward screen staat.
+* 7.) Je kan het water in lopen zonder consequenties en daardoor de wereld uit kan lopen.
+* 8.) Er zitten geen animaties in het spel, waardoor het moeilijk is om te zien of je bepaalde acties doet (zoals herladen of met het zwaard slaan)
+* 9.) Het loot op de eiland herlaad nooit, dus het spel heeft een definitief einde terwijl het oneindig moet zijn.
+* 10.) Niet alle inventory icoontjes zijn er waardoor het moeilijk is te zien wat alles doet (bijvoorbeeld healer rol heeft een gun in het eerste vakje terwijl de healer rol geen gun heeft. De graal heeft geen inventory icoon, maar een wit vlakje.)
+* 11.) De loot die op het eiland spawned soms op dezelfde plek en daardoor komen ze in elkaar terecht.
+* 12.) Vijanden spawnen nu alleen als je een trigger inloopt, waardoor een speler heel veel vijanden kan spawnen.
+* 13.) er zit geen UI boven de friendlies waardoor hun health moeilijk in te schatten is.
+* 14.) Friendlies/Enemies lopen de zee in zonder consequenties en kunnen daardoor de wereld uitlopen.
+
+# Goedepunten reflectie process & samenwerking:
+
+* 1.) De communicatie tussen de developers is goed verlopen. We zijn vaak bij elkaar gekomen om met elkaar te overleggen als we ergens niet uitkwamen. Of ook met de afspraken die we hadden gemaakt. Zoals het verloop van pull requests, mergen, commits en hoe we andere belangrijke zaken via de afspraken volgden. Daarnaast deden we vaak aan pair programming zodat we het werk process sneller ging en elkaar daarin konden begeleiden, waardoor we ook weer van 
+elkaar leerden.
+
+* 2.) De planning was goed te overzien we wisten wat ons te doen stond, en waar wij de planning konden vinden van de sprint waarin we zaten. Daarnaast de planning en de deadlines waren goed haalbaar, dat kwam ook door de manier van communiceren en de manier van onze planning.
+
+* 3.) Als team konden we het goed met elkaar vinden. We wisten van elkaar wat we konden verwachten, en doordat we de kwaliteiten vanaf het begin van elkaar te weten zijn gekomen, konden we daar goed op elkaar inspelen als dat nodig was.
+
+* 4.) Er werd altijd goed gecommuniceerd door elkaar in discord als iemand wat later was of als iemand ziek is. Dat werdt goed vooraf aangegeve waardoor wij op de hoogte waren als team. Ook als iemand afspraken had zoals voor bij de dokter of andere privé zaken.
+
+# Verbeterpunten reflectie process & samenwerking:
+
+* 1.) Soms was er wat verwarring tussen de artists en developers als het ging om wanneer er voor de artists. Iets klaar moest zijn zoals een animatie of een finished model.
+
+* 2.) De communicatie over het concept was niet altijd even duidelijk. Zaten vaak wat verwarringen in waardoor het voor bepaalde personen niet meer duidelijk was, wat nou het uiteindelijke doel was betreft het concept. Dat was vooral in het begin het geval. In het begin waren daarom ook geen conrete beslissingen genomen en ideeën over wat het uiteindelijke moest gaan worden.
+
+* 3.) De feedback die wij kregen van de klant was de dat de core gameplay te groot was. en dat het niet goed verbeterd was, waardoor de klant daarin sprint 2 en 3 steeds op terug kwam. Wat ons als team daar tegen aan liepen.
+
+* 4.) Het probleem wat vaker voor kwam was dat de meningen verdeeld waren over de scope van de game dat die te groot was. Dat werd ook in sprint 1 gezegd door de klant. En dat we een deel moesten schrappen en dat beter moesten bekijken om het makkelijker te maken voor ons, Waar we in eerste instantie mee aan de slag gingen alleen, niet iedereen nam dat serieus en dacht komt wel goed. En die mindset had anders gemoeten.
+
 # Sprint refinement/retrospective:
 Wij hebben met het hele team samen gezeten na elke sprint review om het te bespreken. We hebben eerst besproken wat goed en wat slecht ging (retrospective), daarna hebben wij de feedback van de sprintreview besproken. Hierna hebben wij ook naar de Trello gekeken om te kijken wat er nog allemaal veranderd moest worden (refinement).
 
