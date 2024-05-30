@@ -662,180 +662,186 @@ stand-down
 
 ## 07-05-2024
 stand-up
-jori: (?)
-rick: Ziek
-kilian: Ziek
+* jori: (?)
+* rick: Ziek
+* kilian: Ziek
 
-anas: Ziek
-nils: 
-marcellus: Vfx maken
-lisa: Ziek
+* anas: Ziek
+* nils: 
+* marcellus: Vfx maken
+* lisa: Ziek
 
 
 stand-down
-jori:
-rick:
-kilian: 
+* jori:
+* rick:
+* kilian: 
 
-anas: Ziek
-nils:
-marcellus: 
-lisa: 
+* anas: Ziek
+* nils:
+* marcellus: 
+* lisa: 
 
 ## 13-05-2024
 
 stand-up
-jori: 
-rick: funcionaliteit side quests
-kilian: 
+* jori: prototype test build
+* rick: funcionaliteit side quests
+* kilian: Prototype test build
 
-anas: Vuur shader verder gemaakt 
-nils: assets voor character maken 
-marcellus: models verbeteren
-lisa: beschikbaar voor de devs (mogelijk sounds effects)
+* anas: Vuur shader verder gemaakt 
+* nils: assets voor character maken 
+* marcellus: models verbeteren
+* lisa: beschikbaar voor de devs (mogelijk sounds effects)
 
 
 stand-down
-jori:
-rick:
-kilian: 
+* jori: Build gemaakt en uitgetest 
+* rick: Side quests stuk verder gekomen
+* kilian: build tests gemaakt
 
-anas: Vuur shader losgelaten en verder gegaan met props
-nils: gras vernieuwd, gras texture gemaakt, schetsen gemaakt voor nieuwe props, begin 3d modelen
-marcellus: models aangepast
-lisa: 
+* anas: Vuur shader losgelaten en verder gegaan met props
+* nils: gras vernieuwd, gras texture gemaakt, schetsen gemaakt voor nieuwe props, begin 3d modelen
+* marcellus: models aangepast
+* lisa: sound effects
 
 
 
 ## 14-05-2024
 stand-up
-jori: ziek
-rick: side quest
-kilian: prototype 
+* jori: ziek
+* rick: side quest
+* kilian: prototype 
 
-anas: Animaties van players / npc’s fixen
-nils: haak en piraten hoed assets
-marcellus: ziek
-lisa: sound effect zoeken en inleveren
+* anas: Animaties van players / npc’s fixen
+* nils: haak en piraten hoed assets
+* marcellus: ziek
+* lisa: sound effect zoeken en inleveren
 
 stand-down
-jori:
-rick: verder werken sidequest
-kilian: 
+* jori: ziek
+* rick: verder werken sidequest
+* kilian: prototype
 
-anas: Animaties gefixt (?) piratenhoed bezig geweest
-nils: haak asset gemaakt, houten been asset
-marcellus: ziek
-lisa: muziek gezocht, en heeft de voting klaarstaan
+* anas: Animaties gefixt (?) piratenhoed bezig geweest
+* nils: haak asset gemaakt, houten been asset
+* marcellus: ziek
+* lisa: muziek gezocht, en heeft de voting klaarstaan
 
 
 
 ## 16-05-2024
 stand-up
-jori: prototype en usertest
-rick: prototype en usertest
-kilian: prototype en usertest
+* jori: prototype en usertest
+* rick: prototype en usertest
+* kilian: prototype en usertest
 
-anas: assets
-nils: assets
-marcellus: assets 
-lisa: battle sounds/music
+* anas: assets
+* nils: assets
+* marcellus: assets 
+* lisa: battle sounds/music
 
 stand-down
-jori:prototype gemaakt - gedaan usertest formulier binnen
-rick: prototype gemaakt - gedaan usertest formulier binnen
-kilian: prototype gemaakt - gedaan usertest formulier binnen
+* jori:prototype gemaakt - gedaan usertest formulier binnen
+* rick: prototype gemaakt - gedaan usertest formulier binnen
+* kilian: prototype gemaakt - gedaan usertest formulier binnen
 
-anas: assets
-nils: assets 
-marcellus: assets
-lisa: voting gekeken.
+* anas: assets
+* nils: assets 
+* marcellus: assets
+* lisa: voting gekeken.
 
 ## 17-05-2024
 stand-up
-jori: documentatie
-rick: documentatie usertest doornemen
-kilian: animaties fixen - usertest - documentatie
+* jori: documentatie
+* rick: documentatie usertest doornemen
+* kilian: animaties fixen - usertest - documentatie
 
-anas: later
-nils: oproepbaar
-marcellus: oproepbaar
-lisa: battle music en sound effects inleveren 
+* anas: later
+* nils: oproepbaar
+* marcellus: oproepbaar
+* lisa: battle music en sound effects inleveren 
 
 
 stand-down
-jori: gewerkt aan de documentatie
-rick: met killian samen de resultaten doorgenomen en gewerkt aan de documentatie
-kilian: geprobeerd de animaties te laten werken is niet gelukt, samen met rick overlegt over de resultaten van de usertest en gewerkt aan de documentatie
+* jori: gewerkt aan de documentatie
+* rick: met killian samen de resultaten doorgenomen en gewerkt aan de documentatie
+* kilian: geprobeerd de animaties te laten werken is niet gelukt, samen met rick overlegt over de resultaten van de usertest en gewerkt aan de documentatie
 
-anas: 
-nils:
-marcellus: 
-lisa: sound effects ingeleverd.
+* anas: 
+* nils:
+* marcellus: 
+* lisa: sound effects ingeleverd.
 
 ## 21-05-2024
 stand-up
-jori : Feedback usertest invoegen
-rick: documentatie
-kilian: Feedback usertest invoegen 
+* jori : Feedback usertest invoegen
+* rick: documentatie
+* kilian: Feedback usertest invoegen 
 
 anas: 
-nils: documentatie
-marcellus: 
-lisa: ziek 
+* nils: documentatie
+* marcellus: 
+* lisa: ziek 
 
 stand-down
-jori :Feedback usertest invoegen
-rick: documentatie
-kilian: Feedback usertest invoegen
+* jori :Feedback usertest invoegen
+* rick: documentatie
+* kilian: Feedback usertest invoegen
 
 anas: 
-nils: documentatie
-marcellus: 
-lisa: visualsheets documentatie devs gemaakt.
+* nils: documentatie
+* marcellus: 
+* lisa: visualsheets documentatie devs gemaakt.
 
 ## 23-05-2024
 stand-up
-jori: documentatie
-rick: documentatie
-kilian: documentatie
+* jori: documentatie
+* rick: documentatie
+* kilian: documentatie
 
 anas: 
-nils: documentatie
-marcellus: 
-lisa:  documentatie en sprint presentatie
+* nils: documentatie
+* marcellus: 
+* lisa:  documentatie en sprint presentatie
 
 stand-down
-jori:
-rick:
-kilian: 
+* jori:
+* rick:
+* kilian: 
 
-anas: 
-nils: documentatie
-marcellus: 
-lisa: 
+* anas: 
+* nils: documentatie
+* marcellus: 
+* lisa: 
 
 ## 24-05-2024
 stand-up
-jori:  sprint presentatie
-rick:  sprint presentatie
-kilian:  sprint presentatie
+* jori:  sprint presentatie
+* rick:  sprint presentatie
+* kilian:  sprint presentatie
 
-anas:  sprint presentatie
-nils:  sprint presentatie
-marcellus:  sprint presentatie
-lisa: sprint presentatie
+* anas:  sprint presentatie
+* nils:  sprint presentatie
+* marcellus:  sprint presentatie
+* lisa: sprint presentatie
 
 
 stand-down
-jori:
-rick:
-kilian: 
+* jori: Retro en sprint review
+* rick: Retro en sprint review
+* kilian: Retro en sprint review
 
-anas: 
-nils:
-marcellus: 
-lisa: 
+* anas: Retro en sprint review
+* nils: Retro en sprint review
+* marcellus: Retro en sprint review
+* lisa: Retro en sprint review
+
+# Stand-up 30-05-2024
+
+Rick: Verbeteringspunten van userstories maken nummers 17, 18
+Jori: Userstories nummers maken 15, 16
+Kilian: Userstories maken 19, 20, 21, 22
 
 
 
