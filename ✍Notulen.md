@@ -1,26 +1,55 @@
 # Gamereflectie goedepunten:
 * 1.) Art style past goed bij elkaar, niets waarvan je zou denken "dat hoort er niet in".
+
 * 2.) Er zijn een aantal features die precies uitgewerkt zijn zoals we in gedachten hadden. Voorbeelden zijn de emotes, Rollenbord en inventory systeem.
-* 3.) We hebben in een korte tijd veel features kunnen verwerken, een voorbeeld daarvan is de eerste sprint waarmee we all een basis hadden neergezet voor de ai friendlies + enemies, playermovement.
+
+* 3.) We hebben in een korte tijd veel features kunnen verwerken, een voorbeeld daarvan is de eerste sprint waarmee we all een basis hadden neergezet voor de ai friendlies + enemies en de playermovement.
+
 * 4.) Er zitten friendly & enemies AI in het spel waardoor het spel speelbaar is als er geen andere spelers in het spel aanwezig zijn.
+
 * 5.) Er is duidelijk een voortgang in het spel, doordat de upgradeshop je steeds sterker maakt.
+
 * 6.) Doordat we gebruik maken van een emote wheel + ping kunnen we via universal language communiceren met andere spelers.
+
+* 7.) De game start gelijk op en kan binnen 5 seconden ingeladen zijn wat een hoge prioriteit heeft.
+
+* 8.) Dankzij de profiler hebben we kunnen inzien hoe zwaar de game is en door die informatie hebben we de game kunnen optimaliseren zodat het soepel loopt.
+
+* 9.) Doordat de artsyle goed bij elkaar past merk je dat de sfeer van de game fijn is, het oogt fijn waardoor je als speler het niet als niet fijn ervaart.
+
 
 # Gamereflectie verbeterpunten:
 * 1.) Het zwaard raakt alleen vijanden als je een bepaalde kant op kijkt.
-* 2.) Doordat de crosshair niet in het midden staat, lijkt het alsof je soms mist als je de enemie wilt schieten.
+
+* 2.) Doordat de crosshair niet in het midden staat, lijkt het alsof je soms mist als je de enemies wilt schieten.
+
 * 3.) Wanneer de speler een upgrade koopt, is er geen feedback. Bijvoorbeeld er staat geen 3/10 van de upgrades gekocht. 
+
 * 4.) De friendly AI loopt constant tegen de speler aan als ze die willen volgen
+
 * 5.) De enemy AI loopt constant tegen elkaar aan en ziet de speler pas laat. De vijanden hebben ook geen indicator als ze de speler zien.
+
 * 6.) Er is geen visuele hint waar de reward screen staat.
+
 * 7.) Je kan het water in lopen zonder consequenties en daardoor de wereld uit kan lopen.
+
 * 8.) Er zitten geen animaties in het spel, waardoor het moeilijk is om te zien of je bepaalde acties doet (zoals herladen of met het zwaard slaan)
+
 * 9.) Het loot op de eiland herlaad nooit, dus het spel heeft een definitief einde terwijl het oneindig moet zijn.
+
 * 10.) Niet alle inventory icoontjes zijn er waardoor het moeilijk is te zien wat alles doet (bijvoorbeeld healer rol heeft een gun in het eerste vakje terwijl de healer rol geen gun heeft. De graal heeft geen inventory icoon, maar een wit vlakje.)
+
 * 11.) De loot die op het eiland spawned soms op dezelfde plek en daardoor komen ze in elkaar terecht.
+
 * 12.) Vijanden spawnen nu alleen als je een trigger inloopt, waardoor een speler heel veel vijanden kan spawnen.
+
 * 13.) er zit geen UI boven de friendlies waardoor hun health moeilijk in te schatten is.
+
 * 14.) Friendlies/Enemies lopen de zee in zonder consequenties en kunnen daardoor de wereld uitlopen.
+
+* 15.) De webGL build was geen succes het haperde en was een probleem om dat te laten zien in de 2de sprint.
+
+* 16.) Het gras is een probleem door de shader en de manier dat het automatisch wind heeft waardoor de game via de webGL build zwaar is geworden en daardoor de game lagt en hapert.
 
 # Goedepunten reflectie process & samenwerking:
 
@@ -33,15 +62,45 @@ elkaar leerden.
 
 * 4.) Er werd altijd goed gecommuniceerd door elkaar in discord als iemand wat later was of als iemand ziek is. Dat werdt goed vooraf aangegeve waardoor wij op de hoogte waren als team. Ook als iemand afspraken had zoals voor bij de dokter of andere privé zaken.
 
+* 5.) De sfeer was positief als er een probleem was dan konden we dat als team goed bespreken. Ook als je ergens last van had met privé zaken stond het team altijd voor elkaar klaar zodat als het kon, je geholpen kon worden en er begrip was in de situatie voor die persoon.
+
+* 6.) Doordat wij als devs de code conventies goed bijhielden konden we altijd bij elkaar inspringen als nodig was. Bijvoorbeeld als er iemand van ons ziek was konden we gemakkelijk de voortgang voortzetten in de code, omdat er comments bij stonden dat je meteen wist zo werkt het. Zodat je als dev altijd wist hoe het in elkaar zat.
+
+* 7.) De afspraken die we maakten over de documentatie onderling als devs hadden we goed verdeeld zodat iedereen zijn steentje bijdroeg aan het process waarin wij zaten.
+
+* 8.) Als team deden wij elke dag Stand-ups en Stand-downs, ook als je ziek thuis was werdt je erbij betrokken zodat het team ook weet wat jou planningen zijn en doelen zijn voor die betreffende dag plus wat je af hebt gekregen of gedaan hebt.
+
+* 9.) Pull Requests en mergen, de verdeling was zo gedaan dat Lead  Dev Kilian alleen mocht mergen en pull request na mocht kijken van Jori en Rick. Alleen als Kilian zelf een Pull Request maakten, was Jori de desbetreffende die dat alleen mocht nakijken en mergen. Daarnaast werd er altijd opgelet bij de het nakijken van pull requests of alles klopten. Zoals hou je je aan de code conventies en dat is altijd juist gegaan.
+
 # Verbeterpunten reflectie process & samenwerking:
 
 * 1.) Soms was er wat verwarring tussen de artists en developers als het ging om wanneer er voor de artists. Iets klaar moest zijn zoals een animatie of een finished model.
 
+* Hoe hadden we dit kunnen oplossen, als ik ernaar terugkijk hadden we dit makkelijk kunnen oplossen doormiddel van gebruik te maken van meetings zodat we als team konden pijlen waar sta je en hoeveel tijd denk je nodig te hebben zodat je precies als team weet oke dit is hoelang de tijd ervoor nodig is om dit te kunnen maken of te verwerken zodat wij als devs ook meteen weten oke top dan op dat moment kunnen we het samen brengen als het allemaal is geimporteerd in Unity.
+
 * 2.) De communicatie over het concept was niet altijd even duidelijk. Zaten vaak wat verwarringen in waardoor het voor bepaalde personen niet meer duidelijk was, wat nou het uiteindelijke doel was betreft het concept. Dat was vooral in het begin het geval. In het begin waren daarom ook geen conrete beslissingen genomen en ideeën over wat het uiteindelijke moest gaan worden.
+
+* Als oplossing hadden we alles beter naast elkaar neer moeten zetten en moeten zitten van oke wat zijn de core pillars en daar mee van start te gaan in plaats van een los geslagen horde die allemaal ideeën hebben. Als we concreet hadden gekeken naar die core pillars en vanaf die punten een concreet plan hadden gemaakt en daarvan uit een concept hadden we de scope veel kleiner kunnen maken en hadden we de game veel leuker en beter kunnen maken dan hoe de game nu is. 
 
 * 3.) De feedback die wij kregen van de klant was de dat de core gameplay te groot was. en dat het niet goed verbeterd was, waardoor de klant daarin sprint 2 en 3 steeds op terug kwam. Wat ons als team daar tegen aan liepen.
 
+* Na de eerste sprint hadden we eigenlijk meteen een concreet plan moeten neerzetten en moeten kijken wat moeten we schrappen zodat ten eerste de werkdruk wordt verlaagd en ten 2de de niet essentiele features eruit halen. Doordat wij dat niet gedaan hebben sneden we elkaar in de vingers waardoor de klant er elke keer op terug kwam. Hier hadden we als team echt veel beter naar kunnen kijken zodat het team process beter ging en dat we een beter verloop hadden met dit project.
+
 * 4.) Het probleem wat vaker voor kwam was dat de meningen verdeeld waren over de scope van de game dat die te groot was. Dat werd ook in sprint 1 gezegd door de klant. En dat we een deel moesten schrappen en dat beter moesten bekijken om het makkelijker te maken voor ons, Waar we in eerste instantie mee aan de slag gingen alleen, niet iedereen nam dat serieus en dacht komt wel goed. En die mindset had anders gemoeten.
+
+* De oplossing hiervan was geweest is dat we ons concepten die wij als persoon zo graag wouden eigenlijk weg hadden gegooit en echt kijken naar wat belangrijk is, dit is eigenlijk hetzelfde principe als wat er als oplossing wordt weergeven in nummer 3. We hadden hierin tegen gewoon echt duidelijker moeten zijn en als team echt moeten zitten van NEE dat doen we niet dan goed beargumenteren waarom niet. Moeten we dan wel netjes houden niet dat we dan boos zouden worden. Maar wel dat het zo beargumenteerd werd dat we het begrepen en dat mensen hun geliefde idee toch los lieten.
+
+* 5.) Wat beter kon was de motivatie nadat sprint 3 naderde merkte je dat iedereen het echt wou doorzetten alleen soms miste erbij bepaald teamgenoten nog de motivatie waardoor sommige vaker te laat kwamen en best wel erg te laat kwamen. Ze gaven het wel aan en communiceerden dat naar het team toe alleen het werd meer een gewoonte dan het kan gebeuren.
+
+* Hierin hadden we eerder mee moeten beginnen dit heeft vooral te maken dat we steeds tegen de zelfde dingen aanliepen, hiervoor hadden we echt bij elkaar moeten zitten en ff erbij stil moeten staan van oke jongens ik merk we worden steeds gedemotiveerd, en hadden doormiddel van een meeting en plannen maken die motivatie terug kunnen brengen zodat wij als team de peper onder onze reet hadden kunnen drukken en kunnen zeggen let's go we gaan ervoor we laten zien wie wij als team zijn en dat we dit kunnen we hadden zo een oppepper echt nodig en dat hadden we echt kunnen doen als we met elkaar hadden gezeten.
+
+* 6.) Als devs hadden we de artists beter moeten begeleiden in Trello. Zodat zij hun to-do's beter konden opschrijven en daardoor wij als devs een veel betere overzicht hadden. Over hoe het process was voor hun als artists.
+
+* Dit hadden we eigenlijk al vanaf dag 1 moeten doen. een uurtje in moeten plannen dat iedereen mee keek met een scherm en dat wij als devs lieten zien van zo werkt trello dit houden deze stappen in, zo maak je een to-do enzovoort. Dit hadden we kunnen doen zodat we een veel beter inzicht hadden gehad en dat we het makkelijker konden afstrepen als iets klaar was geweest. Dit had de artists geholpen en de drive gegeven om zo trello te gebruiken en ons als devs de drive gegeven om zo nog een beter overzicht te krijgen met hoelang er bezig is geweest of bezig zijn met een asset, animatie of hele anderzaken die met art te maken hebben.
+
+* 7.) Als team moesten we sommige teamgenoten achter hun reed aan zitten als het ging over assets en of animaties, van we hebben het nodig het moet er nu in staan zodat we geen tijd nood kregen. Wat wel uiteindelijk het geval was.
+
+* Dit is basically de zelfde oplossing als nummer 6. We hadden als team hiervoor een beter inzicht moeten tonen vooral met Trello dit had hun een indicatie gegeven zodat er wel een soepeler process was geweest en dat is erg belangrijk als je alles optijd wilt hebben. Ja we hadden de deadlines opschreven op een bord zodat iedereen wist hoe wat. Alleen bepaalde dingen hadden gewoon beter gekunt en dit is daar 1 van.
 
 # Sprint refinement/retrospective:
 Wij hebben met het hele team samen gezeten na elke sprint review om het te bespreken. We hebben eerst besproken wat goed en wat slecht ging (retrospective), daarna hebben wij de feedback van de sprintreview besproken. Hierna hebben wij ook naar de Trello gekeken om te kijken wat er nog allemaal veranderd moest worden (refinement).
