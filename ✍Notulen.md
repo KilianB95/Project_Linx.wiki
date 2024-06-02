@@ -1,130 +1,121 @@
-# Gamereflectie goedepunten:
-* 1.) Art style past goed bij elkaar, niets waarvan je zou denken "dat hoort er niet in".
+# Gamereflectie goede punten:
+* 1.) Er is geen stijlbreuk, alle dingen passen goed bij elkaar. Hierdoor word de speler niet uit het spel gehaald door slecht passende assets.
 
-* 2.) Er zijn een aantal features die precies uitgewerkt zijn zoals we in gedachten hadden. Voorbeelden zijn de emotes, Rollenbord en inventory systeem.
+* 2.) Er zijn een aantal features die precies uitgewerkt zijn zoals we in gedachten hadden. Voorbeelden hiervan zijn het emotewiel, het rollenbord en het inventorysysteem.
 
-* 3.) We hebben in een korte tijd veel features kunnen verwerken, een voorbeeld daarvan is de eerste sprint waarmee we all een basis hadden neergezet voor de ai friendlies + enemies en de playermovement.
+* 3.) We hebben in een korte tijd veel features kunnen verwerken, een voorbeeld daarvan is dat we tijdens de eerste sprint al een basis hadden neergezet voor de ai en de playermovement.
 
-* 4.) Er zitten friendly & enemies AI in het spel waardoor het spel speelbaar is als er geen andere spelers in het spel aanwezig zijn.
+* 4.) Er zitten friendly & enemies AI in het spel waardoor het spel speelbaar is als er geen andere spelers in het spel aanwezig zijn. We zijn hier trots op omdat AI geen makkelijke taak is.
 
-* 5.) Er is duidelijk een voortgang in het spel, doordat de upgradeshop je steeds sterker maakt.
+* 5.) Er is duidelijke voortgang in het spel, bijvoorbeeld de upgradeshop die je steeds sterker maakt.
 
-* 6.) Doordat we gebruik maken van een emote wheel + ping kunnen we via universal language communiceren met andere spelers.
+* 6.) We hebben de core pillar universele taal behaalt door een emotewiel en een ping te hebben in het spel.
 
-* 7.) De game start gelijk op en kan binnen 5 seconden ingeladen zijn wat een hoge prioriteit heeft.
-
-* 8.) Dankzij de profiler hebben we kunnen inzien hoe zwaar de game is en door die informatie hebben we de game kunnen optimaliseren zodat het soepel loopt.
-
-* 9.) Doordat de artsyle goed bij elkaar past merk je dat de sfeer van de game fijn is, het oogt fijn waardoor je als speler het niet als niet fijn ervaart.
+* 7.) We hebben de core pillar instant gaming behaalt doordat het spel binnen 5 seconden ingeladen is.
 
 
 # Gamereflectie verbeterpunten:
 * 1.) Het zwaard raakt alleen vijanden als je een bepaalde kant op kijkt.
 
-* 2.) Doordat de crosshair niet in het midden staat, lijkt het alsof je soms mist als je de enemies wilt schieten.
+* 2.) Doordat de crosshair niet in het midden staat, lijkt het alsof je soms mist terwijl je op een vijand richt.
 
 * 3.) Wanneer de speler een upgrade koopt, is er geen feedback. Bijvoorbeeld er staat geen 3/10 van de upgrades gekocht. 
 
-* 4.) De friendly AI loopt constant tegen de speler aan als ze die willen volgen
+* 4.) De friendly AI loopt constant tegen de speler aan als ze die willen volgen.
 
 * 5.) De enemy AI loopt constant tegen elkaar aan en ziet de speler pas laat. De vijanden hebben ook geen indicator als ze de speler zien.
 
 * 6.) Er is geen visuele hint waar de reward screen staat.
 
-* 7.) Je kan het water in lopen zonder consequenties en daardoor de wereld uit kan lopen.
+* 7.) Je kan het water in lopen zonder consequenties en daardoor kan je de wereld uit lopen.
 
 * 8.) Er zitten geen animaties in het spel, waardoor het moeilijk is om te zien of je bepaalde acties doet (zoals herladen of met het zwaard slaan)
 
 * 9.) Het loot op de eiland herlaad nooit, dus het spel heeft een definitief einde terwijl het oneindig moet zijn.
 
-* 10.) Niet alle inventory icoontjes zijn er waardoor het moeilijk is te zien wat alles doet (bijvoorbeeld healer rol heeft een gun in het eerste vakje terwijl de healer rol geen gun heeft. De graal heeft geen inventory icoon, maar een wit vlakje.)
+* 10.) Niet alle inventoryicoontjes zijn er, waardoor het moeilijk is te zien wat alles doet (bijvoorbeeld healer rol heeft een gun in het eerste vakje terwijl de healer rol geen gun heeft. De graal heeft geen inventoryicoon, maar een wit vlakje).
 
-* 11.) De loot die op het eiland spawned soms op dezelfde plek en daardoor komen ze in elkaar terecht.
+* 11.) De loot die op het eiland spawnt, spawnt soms op dezelfde plek en daardoor komen ze in elkaar terecht.
 
-* 12.) Vijanden spawnen nu alleen als je een trigger inloopt, waardoor een speler heel veel vijanden kan spawnen.
+* 12.) Vijanden spawnen nu alleen als je een trigger in loopt, waardoor één speler heel veel vijanden kan spawnen.
 
-* 13.) er zit geen UI boven de friendlies waardoor hun health moeilijk in te schatten is.
+* 13.) Er zit geen UI boven de friendlies/enemies waardoor hun health moeilijk in te schatten is.
 
-* 14.) Friendlies/Enemies lopen de zee in zonder consequenties en kunnen daardoor de wereld uitlopen.
+* 14.) Friendlies/enemies lopen de zee in zonder consequenties en kunnen daardoor de wereld uit lopen.
 
-* 15.) De webGL build was geen succes het haperde en was een probleem om dat te laten zien in de 2de sprint.
+* 15.) De WebGL build was geen succes het haperde en was een probleem om dat te laten zien in de 2e sprint.
 
-* 16.) Het gras is een probleem door de shader en de manier dat het automatisch wind heeft waardoor de game via de webGL build zwaar is geworden en daardoor de game lagt en hapert.
+* 16.) Het gras zorgde voor veel haperingen in het spel doordat er automatisch wind was toegevoegd.
 
 
-# Gamereflectie verslag Goedepunten:
+# Gamereflectie verslag goede punten:
 
-Hoe het process was met het project zelf en hoe we zaken hebben aangepakt qua features en die hebben verwerkt.
-Wij hebben als team elkaar onderverdeeld in verschillende kanten waar wij als developers en artists goed in zijn.
-Daaruit hebben we gekeken wat we onder konden verdelen. Zelf hebben we de features die nu in de game zitten zoals.
-Enemy AI, Player movement en het UI gedeelte goed kunnen uitvoeren, daarin hebben wij onze doelen behaald als team.
-We hebben verwerkt wat wij als team wilden toepassen en dat is op een juiste manier gelukt.
-Daarin tegen hebben we in een korte tijd deze features tot werking gekregen en hebben we ze ook kunnen uitbreiden en bepaalde features kunnen verbeteren zoals wij dat in gedachten hadden.
-Voorbeelden daarvan zijn de AI en player movement, deze onderdelen hebben we eerst een basis van opgesteld en deze uitgebreid tot een betere functionele feature. deze 2 features waren ook features die met andere features samenwerken zoals de rollen, de manier van een toegepaste pathfinding van de enemy AI, en de functionaliteiten van de friendlies. 
+Het werkproces met het project zelf en hoe we zaken hebben aangepakt qua features was erg goed gegaan:<br>
+Wij hebben als team elkaar onderverdeeld op basis van waar wij als developers en artists goed in zijn. Hierdoor hebben we veel features in het spel kunnen verwerken zoals enemy/friendly AI, player movement, sidequests, upgradeshop, rollen en een zelfgemaakte watershader.
 
-Als we kijken naar de art zijn wij als team juist heel tevreden daarover, de art style dat wij in gedachten hadden als team zijn we juist trots op. Wij wouden een style van low poly en een style die wat zachter van kleur was en een bepaalde warmte geeft en een sfeer van dat je echt op een eiland zit met het gevoel van piracy. Daarnaast zie je ook een duidelijke voortgang doormiddel van de upgrade shop je kan je als speler sterker, sneller maken of zelfs buffier dat je meer kan hebben als de vijanden je beschieten. Dit zijn belanrgijke elementen waar we de doelstellingen in behaald hebben. Het zelfde geld voor het snel in laden van de game 1 van de doelen was in 5 seconden moet het spel ingeladen zijn en dat is ons gelukt. Doormiddel van het gebruik maken van een profiler waardoor wij dieper in het systeem konden kijken konden we zien waar de problemen waren waardoor het systeem wat trager was en waar op geoptimaliseert moest worden. Daar hebben wij ook bepaalde features of objecten moeten optimaliseren om zo ons doel te behalen in 5 seconden in geladen te zijn.
+We hebben veel van de features die we erin wilde hebben er ook echt in gekregen. We hebben veel van deze features ook in een korte tijd kunnen maken, waardoor we genoeg tijd over hadden voor andere zaken (het verfijnen van features, uitbreiden, bugs, implementatie in een prototype, etc.).<br>
+Goede voorbeelden daarvan zijn de AI en de player movement, deze onderdelen hebben we eerst heel basis gemaakt. Daarna hebben we deze features uitgebreid tot een beter functionerende versie ervan. Overigens moesten we in het midden van het project ook redelijk wat veel veranderen om de rollen werkend te krijgen, doordat we nog veel tijd over hadden zijn we niet in de tijdsnood gekomen.
 
-Conclusie wij als team hebben echt gekeken naar wat wij als belangrijke core features zagen en deze toegepast, core features die zijn gelukt zitten er dus ook in zoals de emote wheel om universal language om te kunnen communiceren, in plaats van networking te gebruiken daar bots voor vervangen te gebruiken, een player movement die functioneel werkt en speelbaar is. Waardoor het spel spelen tot zijn recht komt.
-Daarnaast de art style en de models die er in zijn gekomen zijn wij juist hartstikke tevreden over en hebben met trots dat doel behaald wat er was afgesproken. Er zit geen art in waar van je denkt dat hoort er niet in 
+Als we kijken naar de art zijn wij als team daar juist heel tevreden over. De gekozen artstijl waren wij als team gelijk eens over: een low poly style met wat zachtere kleuren die een bepaald warm en tropisch gevoel afgeeft. 
+
+Qua gameplay zie je ook een duidelijke voortgang door de upgradeshop. Als speler kan je sterker, sneller of meer schadebestendig worden hoe meer je speelt. Dit zijn belangrijke elementen waar we de doelstellingen in hebben behaald. Hetzelfde geldt voor het snel inladen van de game. Eén van de doelen was om in 5 seconden het spel in te laten laden en dat is ons gelukt. We hebben de Profiler in Unity gebruikt om de performance van het spel te bekijken, daardoor konden we momenten zien dat het spel hapert en beter achterhalen waardoor dat komt.
+
+Conclusie:<br>
+Wij als team hebben echt gekeken naar wat wij als belangrijke core features zagen en hebben deze ook gemaakt, hierdoor hadden wij snel al een speelbaar prototype. We zijn erg trots op de gekozen artstijl en de gemaakte assets, omdat dit precies is hoe wij de game voor ons zagen.
  
+# Gamereflectie verslag verbeterpunten:
 
-# Gamereflectie verbeterpunten verslag:
+Er konden wat dingen eerder in het spel zijn toegepast, zoals de animaties. De animaties waren gemaakt op een website in plaats van Blender (zoals afgesproken). Hierdoor waren de animaties moeilijk in Unity te verwerken.
 
-Hoe hadden we dingen beter in het project kunnen toepassen. Als we als eerste kijken naar de player animations die zijn er helaas nooit ingekomen dat heeft een paar oorzaken gehad 1 daarvan is, is dat de persoon die daarmee bezig is geweest dus zich niet aan de regels heeft gehouden die wij gezamenlijk hebben opgesteld en die betreffende persoon heeft daar zelf ook aan mee gewerkt aan deze afspraken alleen heeft zich daar niet aangehouden en een eigen weg gevonden die dus niet werkte als die persoon dus wel aan de afspraken had gehouden was deze toegepast geworden. Een ander onderdeel is, is dat we de AI inplaats van een de basis die we nu hebben een betere verdieping konden gebruiken om deze nog uitgebreider konden maken waardoor we deze nog meer immersion konden geven alleen de dat had meer tijd nodig en meer onderzoek om deze op de juiste manier toe te passen. 
+Ook al zijn we trots op de bots die we hebben kunnen maken, we hadden toch liever GOAP (Goal Oriented Action Planning) hadden gebruikt voor AI, maar dit probeerden we te laat erin te doen. Door GOAP te gebruiken zouden we meer controle kunnen hebben over de AI en het veel geavanceerder kunnen maken.
 
-Conclusie wij hadden veel beter moeten kijken naar de features oke zijn wij hier tevreden over willen we dit aanpakken zodat de speelervaring voor de speler beter wordt en een leukerder speelervaring wordt zodat de speler de dopamine krijgt die je wilt als speler. Alleen niet altijd specifiek op de speler zelf wij als developers en artists hadden die feeling ook willen hebben dan hadden wij nog meer trots gehad in onze game en hoe het uiteindelijk is en zal worden. 
-wat ook belangrijk was is dat we beter in het project moesten kijken van hoe we bepaalde dingen konden toepassen als we het bekijken naar de core gameplay. We hebben gekeken naar wat echt belangrijk is en de hoogste prioriteit had alleen je merkte toch dat er wat miste en dat klopt. Daar hadden we veel beter over kunnen overleggen zodat we daar juist dieper op in hadden kunnen gaan. Daarnaast merkte je ook dat met de tijd steeds de tijd krapper werdt waardoor je toch bepaalde beslissingen moest nemen en dat is jammer. Alleen dit hadden we wel beter kunnen oplossen door bepaalde prioriteiten te stellen of zelfs het schrappen van bepaalde features om toch beter tot ons recht te komen. Als ik kijk naar de verbeterpunten van onze game en wat we in eerste instantie er eigenlijk al bij hadden kunnen hebben om zo toch een betere speel ervaring te geven ga ik toch kijken naar. De vijanden dat zij spawnen in waves, de UI boven de enemies en friendlies dat je een duidelijke indicatie hebt gekregen van hoe en wat hun health points zijn. De enemies moeilijker maken doormiddel van een hogere health percentage in plaats van ze in 1 keer neer te krijgen. Waardoor de challenge wegvalt om toch de spanning te krijgen dat je zit van ik wil deze village raiden en hun loot pakken. En dat gebeurt nu niet dat zou makkelijker opgelost kunnen worden waardoor je die spanning wel krijgt en als speler meer moet gaan nadenken over de keuzes die je maakt om deze village te raiden. En zo kan ik op nog meer vlakken er echt heel specifiek op doorgaan. Hoe wij bepaalde zaken beter in de game hadden kunnen aanpakken.
+Als team hadden we beter de second-to-second gameplay kunnen bekijken, dus niet het uiteindelijke doel om de upgrades te kopen maar is het echt leuk om dat doel te behalen.
 
-# Goedepunten reflectie process & samenwerking:
+Tegen het einde van het project hadden we enige tijdsproblemen door meerdere problemen, ook al hadden we aardig wat extra tijd voor dingen ingeplant. Af en toe hadden we ook ideeën die niet helemaal tot stand zijn gekomen omdat we steeds andere dingen een hogere prioriteit gaven, zoals vijanden in waves spawnen, of UI boven de enemies/friendlies. 
 
-* 1.) De communicatie tussen de developers is goed verlopen. We zijn vaak bij elkaar gekomen om met elkaar te overleggen als we ergens niet uitkwamen. Of ook met de afspraken die we hadden gemaakt. Zoals het verloop van pull requests, mergen, commits en hoe we andere belangrijke zaken via de afspraken volgden. Daarnaast deden we vaak aan pair programming zodat we het werk process sneller ging en elkaar daarin konden begeleiden, waardoor we ook weer van 
-elkaar leerden.
+Er is niet enorm veel uitdaging in het spel, dit komt omdat je al erg veel schade doet en de vijanden niet veel HP hebben.
 
-* 2.) De planning was goed te overzien we wisten wat ons te doen stond, en waar wij de planning konden vinden van de sprint waarin we zaten. Daarnaast de planning en de deadlines waren goed haalbaar, dat kwam ook door de manier van communiceren en de manier van onze planning.
+# Goede punten reflectie proces & samenwerking:
 
-* 3.) Als team konden we het goed met elkaar vinden. We wisten van elkaar wat we konden verwachten, en doordat we de kwaliteiten vanaf het begin van elkaar te weten zijn gekomen, konden we daar goed op elkaar inspelen als dat nodig was.
+* 1.) De communicatie tussen de developers is goed verlopen. We zijn vaak bij elkaar gekomen om met elkaar te overleggen als we ergens niet uitkwamen. Afspraken waren ook snel gemaakt zoals het verloop van pull requests, mergen, commits, etc. We hebben ook snel keuzes gemaakt als het ging om nieuwe afspraken maken in het midden van het project. Daarnaast deden we vaak aan pair programming zodat het werkproces sneller ging en elkaar daarin konden begeleiden, waardoor we ook weer van elkaar leerden.
 
-* 4.) Er werd altijd goed gecommuniceerd door elkaar in discord als iemand wat later was of als iemand ziek is. Dat werdt goed vooraf aangegeve waardoor wij op de hoogte waren als team. Ook als iemand afspraken had zoals voor bij de dokter of andere privé zaken.
+* 2.) De planning was goed te overzien, we wisten wat ons te doen stond en waar wij de planning konden vinden van de sprint waar we in zaten. Daarnaast was de planning over het algemeen goed haalbaar en als dit niet het geval was konden we dit gemakkelijk aanpassen.
 
-* 5.) De sfeer was positief als er een probleem was dan konden we dat als team goed bespreken. Ook als je ergens last van had met privé zaken stond het team altijd voor elkaar klaar zodat als het kon, je geholpen kon worden en er begrip was in de situatie voor die persoon.
+* 3.) Als team konden we het goed met elkaar vinden. We wisten van elkaar wat we konden verwachten en doordat we de kwaliteiten vanaf het begin van elkaar te weten zijn gekomen konden we daar goed op inspelen als dat nodig was. De takenverdeling was dan hier ook op gericht.
 
-* 6.) Doordat wij als devs de code conventies goed bijhielden konden we altijd bij elkaar inspringen als nodig was. Bijvoorbeeld als er iemand van ons ziek was konden we gemakkelijk de voortgang voortzetten in de code, omdat er comments bij stonden dat je meteen wist zo werkt het. Zodat je als dev altijd wist hoe het in elkaar zat.
+* 4.) Er werd altijd goed gecommuniceerd door elkaar in Discord. Als iemand wat later was of als iemand ziek is dan werd goed vooraf aangegeven waardoor wij op de hoogte waren als team. Ook als iemand afspraken had zoals voor bij de dokter of andere privézaken.
 
-* 7.) De afspraken die we maakten over de documentatie onderling als devs hadden we goed verdeeld zodat iedereen zijn steentje bijdroeg aan het process waarin wij zaten.
+* 5.) De sfeer was vrijwel altijd positief. Als er een probleem was dan konden we dat als team goed bespreken, zowel persoonlijke als projectproblemen. Bijvoorbeeld als iemand ergens veel moeite mee had, dan kon iemand anders het gemakkelijk overnemen of ermee helpen.
 
-* 8.) Als team deden wij elke dag Stand-ups en Stand-downs, ook als je ziek thuis was werdt je erbij betrokken zodat het team ook weet wat jou planningen zijn en doelen zijn voor die betreffende dag plus wat je af hebt gekregen of gedaan hebt.
+* 6.) Doordat wij als devs de code conventies goed naleefden was het gemakkelijk om met de code van iemand anders te gaan werken. Bijvoorbeeld door comments te gebruiken bij complexe functies was het gemakkelijk om deze te gebruiken zonder hulp nodig te hebben.
 
-* 9.) Pull Requests en mergen, de verdeling was zo gedaan dat Lead  Dev Kilian alleen mocht mergen en pull request na mocht kijken van Jori en Rick. Alleen als Kilian zelf een Pull Request maakten, was Jori de desbetreffende die dat alleen mocht nakijken en mergen. Daarnaast werd er altijd opgelet bij de het nakijken van pull requests of alles klopten. Zoals hou je je aan de code conventies en dat is altijd juist gegaan.
+* 7.) De afspraken die we maakten over de documentatie onderling als devs hadden we goed verdeeld zodat iedereen goed zijn steentje kon bijdragen. Hierdoor volde het niet alsof er één iemand alles moest schrijven terwijl de rest leuk kon programmeren.
 
-# Verbeterpunten reflectie process & samenwerking:
+* 8.) Als team deden wij elke dag Stand-ups en Stand-downs, ook als je ziek thuis was werd je erbij betrokken zodat het team ook weet wat jouw voortgang was.
 
-* 1.) Soms was er wat verwarring tussen de artists en developers als het ging om wanneer er voor de artists. Iets klaar moest zijn zoals een animatie of een finished model.
+* 9.) Pull requests en mergen ging goed. Er waren vrij weinig merge errors en de weinige die we hadden konden zelf opgelost worden of waren snel opgelost. De verdeling van de beoordeling van pull requests ging ook goed, het was zo verdeeld dat niemand zijn eigen werk nakeek. Door het nakijken van al het werk was er ook vrijwel nooit een breuk in de code conventies.
 
-* Hoe hadden we dit kunnen oplossen, als ik ernaar terugkijk hadden we dit makkelijk kunnen oplossen doormiddel van gebruik te maken van meetings zodat we als team konden pijlen waar sta je en hoeveel tijd denk je nodig te hebben zodat je precies als team weet oke dit is hoelang de tijd ervoor nodig is om dit te kunnen maken of te verwerken zodat wij als devs ook meteen weten oke top dan op dat moment kunnen we het samen brengen als het allemaal is geimporteerd in Unity.
+# Verbeterpunten reflectie proces & samenwerking:
 
-* 2.) De communicatie over het concept was niet altijd even duidelijk. Zaten vaak wat verwarringen in waardoor het voor bepaalde personen niet meer duidelijk was, wat nou het uiteindelijke doel was betreft het concept. Dat was vooral in het begin het geval. In het begin waren daarom ook geen conrete beslissingen genomen en ideeën over wat het uiteindelijke moest gaan worden.
+* 1.) De communicatie over het concept was niet altijd even duidelijk tussen de artists en developers. Dit kwam mede doordat we eigenlijk als team niet vaak elkaar het spel lieten spelen, alleen af en toe lieten zien. Doordat we in de proef proeve lang over het concept deden hebben we eigenlijk té kort aan dit concept gezeten. Hierdoor hebben we niet alles fijn uitgewerkt onder elkaar.
 
-* Als oplossing hadden we alles beter naast elkaar neer moeten zetten en moeten zitten van oke wat zijn de core pillars(Universal Language, Altijd live, Co-op Gameplay, Instant Gaming en online persitence) en daar mee van start te gaan in plaats van een los geslagen horde die allemaal ideeën hebben. Als we concreet hadden gekeken naar die core pillars en vanaf die punten een concreet plan hadden gemaakt en daarvan uit een concept hadden we de scope veel kleiner kunnen maken en hadden we de game veel leuker en beter kunnen maken dan hoe de game nu is. 
+* Als oplossing hadden we eigenlijk een soort game design document moeten maken, waarin alle dingen stonden en de keuzes die genomen zijn. Bijvoorbeeld een slide op een presentatie die praat over waarom we voor bots kozen en niet voor echte multiplayer, omdat sommige artists nog het idee hadden dat er multiplayer in kwam.
 
-* 3.) De feedback die wij kregen van de klant was de dat de core gameplay te groot was. en dat het niet goed verbeterd was, waardoor de klant daarin sprint 2 en 3 steeds op terug kwam. Wat ons als team daar tegen aan liepen.
+* 2.) De feedback van de klant over de te grote scope was niet goed verwerkt. Hierdoor was het terugkomende feedback in de andere 2 sprints.
 
-* Na de eerste sprint hadden we eigenlijk meteen een concreet plan moeten neerzetten en moeten kijken wat we moesten schrappen zodat ten eerste de werkdruk wordt verlaagd en ten 2de de niet essentiele features eruit halen. Doordat wij dat niet gedaan hebben sneden we elkaar in de vingers waardoor de klant er elke keer op terug kwam. Hier hadden we als team echt veel beter naar kunnen kijken zodat het team process beter ging en dat we een beter verloop hadden met dit project.
+* Als oplossing hadden we eigenlijk minder bang moeten zijn om features echt te schrappen. We hadden meer moeten focussen op echt de second-to-second gameplay goed te moeten maken zodat we een goede basis hadden waarop we kunnen bouwen. We hadden voor ogen dat als we deze features er niet in kregen dat we dan de core pillars niet hadden behaalt, terwijl we ook gewoon de basis goed hadden kunnen maken en dan nog tijd over hebben voor de andere features.
 
-* 4.) Het probleem wat vaker voor kwam was dat de meningen verdeeld waren over de scope van de game dat die te groot was. Dat werd ook in sprint 1 gezegd door de klant. En dat we een deel moesten schrappen en dat beter moesten bekijken om het makkelijker te maken voor ons, Waar we in eerste instantie mee aan de slag gingen alleen, niet iedereen nam dat serieus en dacht komt wel goed. En die mindset had anders gemoeten.
+* 3.) De motivatie na de sprint 2 review zakte wat in. Dit kwam mede door de vakantie die er tussen zat, maar ook door veel negatieve feedback.
 
-* De oplossing hiervan was geweest is dat we ons concepten die wij als persoon zo graag wouden eigenlijk weg hadden moeten gooien en echt kijken naar wat belangrijk is, dit is eigenlijk hetzelfde principe als wat er als oplossing wordt weergeven in nummer 3. We hadden hierin tegen gewoon echt duidelijker moeten zijn en als team echt moeten zitten van NEE! dat doen we niet dan goed beargumenteren waarom niet. Moeten we dan wel netjes houden niet dat we dan boos zouden worden. Maar wel dat het zo beargumenteerd werd dat we het begrepen en dat mensen hun geliefde idee toch los lieten.
+* Dit zou misschien deels kunnen worden opgelost door in de vakantie meer door te werken, het was nu eigenlijk optioneel, maar als we een iets meer relaxt werkschema aanhielden dan zouden we een stuk minder motivatie verloren zijn doordat we niet ineens weer van 09:00-16:00 op school moesten zitten.
 
-* 5.) Wat beter kon was de motivatie nadat sprint 3 naderde merkte je dat iedereen het echt wou doorzetten alleen soms miste erbij bepaald teamgenoten nog de motivatie waardoor sommige vaker te laat kwamen en best wel erg te laat kwamen. Ze gaven het wel aan en communiceerden dat naar het team toe alleen het werd meer een gewoonte dan het kan gebeuren.
+* 4.) De artists hadden meer begeleiding nodig voor GitHub en Trello, hierdoor zou het wat makkelijker zijn om de Trello en de planning voor het bord bij te houden.
 
-* Hierin hadden we eerder mee moeten beginnen dit heeft vooral te maken dat we steeds tegen de zelfde dingen aanliepen, hiervoor hadden we echt bij elkaar moeten zitten en ff erbij stil moeten staan van oke jongens ik merk we worden steeds gedemotiveerd, en hadden doormiddel van een meeting en plannen maken die motivatie terug kunnen brengen zodat wij als team de peper onder onze reet hadden kunnen drukken en kunnen zeggen let's go we gaan ervoor we laten zien wie wij als team zijn en dat we dit kunnen we hadden zo een oppepper echt nodig en dat hadden we echt kunnen doen als we met elkaar hadden gezeten.
+* Dit hadden we eigenlijk al vanaf dag 1 moeten doen. Eén plek waar een kleine stap-voor-stap handleiding staat voor hoe de GitHub en Trello werken zou dit probleem kunnen hebben verholpen.
 
-* 6.) Als devs hadden we de artists beter moeten begeleiden in Trello. Zodat zij hun to-do's beter konden opschrijven en daardoor wij als devs een veel betere overzicht hadden. Over hoe het process was voor hun als artists.
+* 5.) Soms moest er gevraagd worden of assets in Unity gezet konden worden.
 
-* Dit hadden we eigenlijk al vanaf dag 1 moeten doen. een uurtje in moeten plannen dat iedereen mee keek met een scherm en dat wij als devs lieten zien van zo werkt trello dit houden deze stappen in, zo maak je een to-do enzovoort. Dit hadden we kunnen doen zodat we een veel beter inzicht hadden gehad en dat we het makkelijker konden afstrepen als iets klaar was geweest. Dit had de artists geholpen en de drive gegeven om zo trello te gebruiken en ons als devs de drive gegeven om zo nog een beter overzicht te krijgen met hoelang er bezig is geweest of bezig zijn met een asset, animatie of hele anderzaken die met art te maken hebben.
-
-* 7.) Als team moesten we sommige teamgenoten achter hun reed aan zitten als het ging over assets en of animaties, van we hebben het nodig het moet er nu in staan zodat we geen tijd nood kregen. Wat wel uiteindelijk het geval was.
-
-* Dit is basically de zelfde oplossing als nummer 6. We hadden als team hiervoor een beter inzicht moeten tonen vooral met Trello dit had hun een indicatie gegeven zodat er wel een soepeler process was geweest en dat is erg belangrijk als je alles optijd wilt hebben. Ja we hadden de deadlines opschreven op een bord zodat iedereen wist hoe wat. Alleen bepaalde dingen hadden gewoon beter gekunt en dit is daar 1 van.
+* Een oplossing hiervoor is dat we de afspraken harder hadden moeten afdwingen door bijvoorbeeld na elke stand-down te zeggen dat ze eerste de assets naar Unity moesten pushen voordat ze echt klaar waren.
 
 # Sprint refinement/retrospective:
 Wij hebben met het hele team samen gezeten na elke sprint review om het te bespreken. We hebben eerst besproken wat goed en wat slecht ging (retrospective), daarna hebben wij de feedback van de sprintreview besproken. Hierna hebben wij ook naar de Trello gekeken om te kijken wat er nog allemaal veranderd moest worden (refinement).
@@ -967,12 +958,6 @@ stand-down
 
 # Stand-up 30-05-2024
 
-Rick: Verbeteringspunten van userstories maken nummers 17, 18
-Jori: Userstories nummers maken 15, 16
-Kilian: Userstories maken 19, 20, 21, 22
-
-
-
-
-
-
+* Rick: Verbeteringspunten van userstories maken nummers 17, 18
+* Jori: Userstories nummers maken 15, 16
+* Kilian: Userstories maken 19, 20, 21, 22
