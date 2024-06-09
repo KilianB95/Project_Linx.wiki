@@ -75,6 +75,8 @@ Tegen het einde van het project hadden we enige tijdsproblemen door meerdere pro
 
 Er is niet enorm veel uitdaging in het spel, dit komt omdat je al erg veel schade doet en de vijanden niet veel HP hebben.
 
+In de backend zou het wat handiger zijn als we eigenlijk een universeel script zouden hebben met bepaalde functies erin, in plaats van dat we dezelfde functies op verschillende plekken hebben.
+
 # Goede punten reflectie proces & samenwerking:
 
 * 1.) De communicatie tussen de developers is goed verlopen. We zijn vaak bij elkaar gekomen om met elkaar te overleggen als we ergens niet uitkwamen. Afspraken waren ook snel gemaakt zoals het verloop van pull requests, mergen, commits, etc. We hebben ook snel keuzes gemaakt als het ging om nieuwe afspraken maken in het midden van het project. Daarnaast deden we vaak aan pair programming zodat het werkproces sneller ging en elkaar daarin konden begeleiden, waardoor we ook weer van elkaar leerden.
