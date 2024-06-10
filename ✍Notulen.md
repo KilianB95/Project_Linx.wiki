@@ -1,5 +1,5 @@
 # Presentatie Userstories:
-https://mediacollegeamsterdam-my.sharepoint.com/:p:/g/personal/31303_ma-web_nl/EecmUIkcHWFAlRu6vXopFnQB8rZemycxD0H8EjL1PlBY3w?e=aeUPNq
+https://mediacollegeamsterdam-my.sharepoint.com/:p:/g/personal/31303_ma-web_nl/EecmUIkcHWFAlRu6vXopFnQB8rZemycxD0H8EjL1PlBY3w?e=Kshass
 
 # Gamereflectie goede punten:
 * 1.) Er is geen stijlbreuk, alle dingen passen goed bij elkaar. Hierdoor word de speler niet uit het spel gehaald door slecht passende assets.
